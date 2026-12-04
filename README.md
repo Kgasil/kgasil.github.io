@@ -24,15 +24,15 @@
 
 
 <!-- kg-nexus-case-v1 -->
-## Nexus — Case de aplicação empresarial / Enterprise application case
+## Nexus — Resultado empresarial do GRAAL / GRAAL enterprise outcome
 
 [**K&G Vision — Nexus | Apresentação e demonstração / Presentation and demo**](https://kgasil.github.io/nexus/)
 
-Primeiro projeto da K&G Vision direcionado a uma grande empresa, desenvolvido para o contexto de propostas técnicas da Bosch Home Comfort, conforme relato do idealizador. Engenharia de processos, automação documental, revisão humana e rastreabilidade. Implantação privada e homologação em andamento. O exemplo público é fictício, sem dados, regras ou documentos corporativos. Não implica contratação, parceria formal, aprovação ou resultados medidos.
+Primeiro resultado empresarial da aplicação do GRAAL direcionado a uma multinacional, desenvolvido para o contexto de propostas técnicas da Bosch Home Comfort, conforme relato do idealizador. Engenharia de processos, automação documental, revisão humana e rastreabilidade. Implantação privada e homologação em andamento. O exemplo público é fictício, sem dados, regras ou documentos corporativos. Não implica contratação, parceria formal, aprovação ou resultados medidos.
 
-K&G Vision's first project aimed at a large enterprise, developed for the Bosch Home Comfort technical proposal context, as reported by its creator. Process engineering, document automation, human review and traceability. Private deployment and acceptance pending. The public example is synthetic; no corporate data, rules or documents are disclosed. No claim of commercial engagement, formal partnership, approval or measured outcomes.
+The first enterprise outcome of K&G Vision's GRAAL methodology, aimed at a multinational, developed for the Bosch Home Comfort technical proposal context, as reported by its creator. Process engineering, document automation, human review and traceability. Private deployment and acceptance pending. The public example is synthetic; no corporate data, rules or documents are disclosed. No claim of commercial engagement, formal partnership, approval or measured outcomes.
 
-Nexus é uma aplicação empresarial complementar aos cinco projetos GRAAL; não modifica os pilares ou a identidade visual institucional. / Nexus is an enterprise application complementary to the five GRAAL initiatives; their pillars and visual identity remain unchanged.
+Nexus é o primeiro resultado empresarial da aplicação do GRAAL: Aprender (Genesis), Construir (Rubedo), Proteger (Argus), Simplificar (Aeris) e Evoluir (Lilium). Não é um sexto projeto nem um novo pilar. / Nexus is the first enterprise outcome of applying GRAAL: Learn (Genesis), Build (Rubedo), Protect (Argus), Simplify (Aeris) and Evolve (Lilium). It is not a sixth project or a new pillar.
 
 ## GRAAL — metodologia empresarial / business methodology
 
