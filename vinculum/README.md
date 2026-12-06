@@ -13,7 +13,7 @@ Motor multissetorial configurável: alimentação, manutenção/reparos, assist�
 | 02 | Base FastAPI/PostgreSQL, autenticação, empresas, usuários, permissões | Testes de isolamento entre empresas e acesso por função |
 | 03 | Motor de conversas e estados, catálogo/serviços, filas, auditoria | Fluxos determinísticos, recuperação de sessão, mensagens duplicadas tratadas |
 | 04 | Meta Cloud API em sandbox, webhook HTTPS, assinatura e envio | Mensagem de teste recebida e respondida; deduplicação, opt-in, janela e templates avaliados |
-| 05 | Módulo alimentação: carrinho, adicionais, disponibilidade, entrega/retirada, taxa por região | Pedidos completos e totais validados; fora de área tratado |
+| 05 | Módulo alimentação: carrinho, adicionais, disponibilidade, entrega/retirada, taxa por região, cupons de desconto opcionais no fechamento | Pedidos completos e totais validados; fora de área tratado; cupons válidos, expirados e limites testados |
 | 06 | Módulo serviços/reparos: chamado, fotos, triagem, orçamento, aprovação, OS, agenda | Ciclo completo com aprovação humana; anexos privados; sem diagnóstico inventado |
 | 07 | Painel web responsivo, gestão de catálogo, filas, responsáveis, status, atendimento humano | Operador finaliza pedidos e chamados; cliente recebe atualização simulada |
 | 08 | Pix por conta do estabelecimento, sandbox, webhook, conciliação, cancelamento | Valor e identificador conferidos no provedor; idempotência; nenhum comprovante aceito como confirmação |
@@ -21,6 +21,15 @@ Motor multissetorial configurável: alimentação, manutenção/reparos, assist�
 | 10 | Produção: hospedagem autorizada, TLS, segredos, backups, LGPD, segurança, restauração | Testes de carga, isolamento, restauração, revisão de privacidade e resposta a incidentes |
 | 11 | Pilotos: 1 negócio alimentar e 1 de manutenção, autorizados | Treinamento, aceite, monitoramento, feedback, custo por cliente e fluxo manual de contingência |
 | 12 | Onboarding replicável, contratos, precificação, documentação, suporte, expansão | Homologação, margem positiva, critérios comerciais e operacionais aprovados |
+
+## Cupons promocionais — requisito complementar (Marco 05, integração Marco 08)
+
+- Cada estabelecimento poderá habilitar ou desabilitar cupons e cadastrar seus próprios códigos pelo painel (Marco 07).
+- Antes de escolher a forma de pagamento, perguntar opcionalmente se o cliente possui cupom; permitir pular. Mostrar subtotal, desconto, frete e total final para confirmação.
+- Regras configuráveis: desconto percentual ou fixo, validade, pedido mínimo, produtos/serviços elegíveis, limite global e por cliente, primeira compra opcional. Por padrão não cumulativo e não aplicável ao frete.
+- Validar exclusivamente no servidor, por empresa, com valores em centavos; impedir total negativo, reutilização indevida e concorrência; reservar/resgatar de forma transacional e definir liberação em cancelamentos conforme política.
+- Registrar auditoria e métricas sem expor dados pessoais; não confirmar pagamentos por comprovante. Ao integrar Pix, gerar cobrança somente após o total final confirmado. Expandir para orçamentos e serviços no Marco 06 quando aplicável.
+- Sem custos de terceiros para o motor de cupons; funcionalidade planejada, não disponível em produção.
 
 ## Guia de implantação desde zero (planejado)
 - Kaio: criar/autorizar conta GitHub e repositório privado `vinculum`, Meta Developers/Business Portfolio, escolher número de teste e depois número comercial, confirmar permissões e verificações oficiais. Assistente: preparar código, instruções de cliques, variáveis de ambiente sem valores reais, Docker, testes e scripts.
