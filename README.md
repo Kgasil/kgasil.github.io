@@ -24,7 +24,9 @@
 
 
 
-## Projetos empresariais / Enterprise projects
+## Criações independentes da K&G Vision / Independent creations by K&G Vision
+
+A K&G Vision é a marca. GRAAL é o ecossistema de cinco pilares: Genesis, Rubedo, Argus, Aeris e Lilium. Nexus e Vinculum são criações independentes da marca, não pilares nem integrantes do ecossistema GRAAL. / K&G Vision is the brand. GRAAL is its five-pillar ecosystem. Nexus and Vinculum are independent creations by the brand, not GRAAL pillars or members.
 
 | Projeto / Project | Apresentação / Presentation | README público / Public README |
 | --- | --- | --- |
@@ -34,7 +36,7 @@
 Código operacional privado; demonstrações públicas ilustrativas. / Private operational source; illustrative public demonstrations.
 
 <!-- kg-nexus-case-v1 -->
-## Nexus — Resultado empresarial do GRAAL / GRAAL enterprise outcome
+## Nexus — Criação empresarial independente / Independent business creation
 
 <!-- nexus-lab-v4 -->
 **Nexus Lab v4 · Integração e Transformação / Integration & Transformation** — [Experimentar / Try the laboratory](https://kgasil.github.io/nexus/#demo)
@@ -55,7 +57,7 @@ Primeiro resultado empresarial da aplicação do GRAAL direcionado a uma multina
 
 The first enterprise outcome of K&G Vision's GRAAL methodology, aimed at a multinational, developed for the Bosch Home Comfort technical proposal context, as reported by its creator. Process engineering, document automation, human review and traceability. Private deployment and acceptance pending. The public example is synthetic; no corporate data, rules or documents are disclosed. No claim of commercial engagement, formal partnership, approval or measured outcomes.
 
-Nexus é o primeiro resultado empresarial da aplicação do GRAAL: Aprender (Genesis), Construir (Rubedo), Proteger (Argus), Simplificar (Aeris) e Evoluir (Lilium). Não é um sexto projeto nem um novo pilar. / Nexus is the first enterprise outcome of applying GRAAL: Learn (Genesis), Build (Rubedo), Protect (Argus), Simplify (Aeris) and Evolve (Lilium). It is not a sixth project or a new pillar.
+Nexus é uma criação independente da K&G Vision que aplica conhecimentos e princípios do GRAAL, sem integrar seu ecossistema de cinco pilares. / Nexus is an independent K&G Vision creation informed by GRAAL principles, outside its five-pillar ecosystem.
 
 ## GRAAL — metodologia empresarial / business methodology
 
@@ -214,6 +216,6 @@ O catálogo é a referência institucional para o estado atual; registros histó
 
 Automação multissetorial pelo WhatsApp: vendas, manutenção, reparos e agendamentos. Demonstração conceitual; consultas comerciais abertas, implantação após validação. / Multi-industry WhatsApp automation: sales, maintenance, repairs and scheduling. Concept demo; business inquiries open, deployment after validation.
 
-Frente comercial transversal, sem alterar os cinco pilares GRAAL nem seus estados de segurança. / Cross-cutting commercial initiative; existing GRAAL pillars and security statuses unchanged.
+Criação comercial independente da marca, fora do ecossistema GRAAL. / Independent commercial creation by the brand, outside the GRAAL ecosystem.
 
 [Site / Website](https://kgasil.github.io/vinculum/) · [Roadmap](https://github.com/Kgasil/kgasil.github.io/blob/main/vinculum/README.md)
