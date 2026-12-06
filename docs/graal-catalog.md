@@ -184,3 +184,12 @@ A meta é qualidade comprovada >=9/10, não uma nota de marketing. / Target is e
 
 ## Rubedo 1.0.1 — 27/11/2026
 Publicação aprovada pelo idealizador após validação CI e aprovação manual relatada de Chrome/Edge Windows, Defender e acessibilidade. / Maintainer-approved publication after CI and reported manual acceptance; no independent antivirus or accessibility certification. [Matriz / Matrix](https://github.com/Kgasil/rubedo/blob/main/docs/homologation-1.0.1.md) · [PR #1](https://github.com/Kgasil/rubedo/pull/1). Canais WEB/MANUAL preservados; sem publicação em loja. / WEB/MANUAL channels unchanged; no store listing.
+
+<!-- kg-vinculum-20261206 -->
+## Vinculum — Connection & Automation
+
+Automação multissetorial pelo WhatsApp: vendas, manutenção, reparos e agendamentos. Demonstração conceitual; consultas comerciais abertas, implantação após validação. / Multi-industry WhatsApp automation: sales, maintenance, repairs and scheduling. Concept demo; business inquiries open, deployment after validation.
+
+Frente comercial transversal, sem alterar os cinco pilares GRAAL nem seus estados de segurança. / Cross-cutting commercial initiative; existing GRAAL pillars and security statuses unchanged.
+
+[Site / Website](https://kgasil.github.io/vinculum/) · [Roadmap](https://github.com/Kgasil/kgasil.github.io/blob/main/vinculum/README.md)
