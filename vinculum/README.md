@@ -10,6 +10,8 @@
 
 ## Português
 
+Vinculum é uma criação independente da K&G Vision, fora do ecossistema GRAAL de cinco pilares, assim como Nexus.
+
 O Vinculum é uma iniciativa comercial multissetorial de automação empresarial que aproxima o atendimento ao cliente das operações internas, utilizando o WhatsApp como canal de comunicação. A visão é oferecer uma base configurável para diferentes negócios, sem exigir que cada estabelecimento desenvolva seu próprio sistema.
 
 | Módulo planejado | Aplicação |
@@ -29,6 +31,8 @@ O Vinculum é uma iniciativa comercial multissetorial de automação empresarial
 **Estado atual:** pré-lançamento; apresentação e demonstrações fictícias disponíveis, consultas comerciais abertas. Ativação, escopo, preços e prazo de implantação dependem de validação técnica e proposta acordada. Nenhuma integração real ou resultado comercial foi homologado.
 
 ## English
+
+Vinculum is an independent creation by K&G Vision, outside the five-pillar GRAAL ecosystem, alongside Nexus.
 
 Vinculum is a multi-industry commercial automation initiative by K&G Vision. It aims to connect customer conversations on WhatsApp with business operations through configurable workflows for retail, food service, maintenance, repair, appointments and enterprise requests.
 
