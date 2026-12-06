@@ -1,5 +1,48 @@
+<p align="center"><a href="https://kgasil.github.io/vinculum/"><img src="assets/readme-cover.svg" alt="Vinculum — Connection &amp; Automation" width="900"></a></p>
+
 # Vinculum — Connection & Automation
-K&G Vision · conceito em desenvolvimento · 2026-12-06
+
+**Conectando empresas, pessoas e processos. | Connecting businesses, people and processes.**
+
+*by K&G Vision*
+
+[Site oficial / Website](https://kgasil.github.io/vinculum/) · [Demonstração / Demo](https://kgasil.github.io/vinculum/#demo) · [Cupons / Coupons](https://kgasil.github.io/vinculum/#cupons) · [Contato comercial / Business inquiries](https://kgasil.github.io/vinculum/#contato) · [English](#english)
+
+## Português
+
+O Vinculum é uma iniciativa comercial multissetorial de automação empresarial que aproxima o atendimento ao cliente das operações internas, utilizando o WhatsApp como canal de comunicação. A visão é oferecer uma base configurável para diferentes negócios, sem exigir que cada estabelecimento desenvolva seu próprio sistema.
+
+| Módulo planejado | Aplicação |
+| --- | --- |
+| Commerce | Catálogo, carrinho, pedidos, entrega e cupons |
+| Services | Manutenção, reparos, orçamentos e ordens de serviço |
+| Schedule | Agendamentos e confirmações |
+| Finance | Pix por provedor autorizado e conciliação |
+| Support | Atendimento, triagem e transferência para um humano |
+| Insights | Indicadores e relatórios de operação |
+| Enterprise | Integrações e governança corporativa sob avaliação |
+
+**Diferenciais pretendidos:** automação configurável, APIs oficiais, separação dos dados por estabelecimento, controle humano, privacidade, gestão de promoções e ausência de comissão própria sobre pedidos. Os cupons poderão ter descontos fixos ou percentuais, validade por data, quantidade de resgates ou ambos, limite por cliente e regras de elegibilidade.
+
+**Exemplo de jornada:** mensagem → seleção de produto ou serviço → carrinho ou solicitação → cupom opcional → confirmação → pagamento quando aplicável → acompanhamento pelo WhatsApp.
+
+**Estado atual:** pré-lançamento; apresentação e demonstrações fictícias disponíveis, consultas comerciais abertas. Ativação, escopo, preços e prazo de implantação dependem de validação técnica e proposta acordada. Nenhuma integração real ou resultado comercial foi homologado.
+
+## English
+
+Vinculum is a multi-industry commercial automation initiative by K&G Vision. It aims to connect customer conversations on WhatsApp with business operations through configurable workflows for retail, food service, maintenance, repair, appointments and enterprise requests.
+
+Planned capabilities include product and service catalogs, orders, work orders, scheduling, optional discount coupons with date and redemption limits, payment-provider integration, operational dashboards and human handoff. Enterprise integration and governance are future goals. Public demonstrations are illustrative; no live deployment or payment processing is available through this site. Business inquiries are open, with activation subject to technical acceptance and agreed terms.
+
+## Contact / Contato
+
+**Kaio Gabriel da Silva** · [LinkedIn](https://www.linkedin.com/in/kaio-gabriel-da-silva) · [Portfólio / Portfolio](https://kgasil.github.io/portfolio/) · [K&G Vision](https://kgasil.github.io/)
+
+O código operacional permanece privado. Esta documentação pública apresenta a visão e o planejamento; não concede licença sobre software proprietário nem constitui oferta vinculante. / Operational source code remains private. This public documentation describes the vision and roadmap; it grants no proprietary software license and is not a binding offer.
+
+---
+
+## Roadmap e requisitos públicos / Public roadmap and requirements
 
 **Estado:** apresentação estática e simulações fictícias. Não é um produto operacional, não recebe pagamentos, nem mensagens reais. Nenhum cliente ou integração foi homologado.
 
@@ -52,4 +95,4 @@ Motor multissetorial configurável: alimentação, manutenção/reparos, assist�
 Usar ferramentas gratuitas, execução local, dados fictícios e sandboxes oficiais dentro das cotas gratuitas confirmadas. Sem VPS pago, domínio pago, assinaturas de terceiros, saldo de API, cobrança de cartão ou upgrade automático sem autorização explícita. Quando um serviço exigir cobrança, bloquear a integração real e usar mock local; registrar alternativa, limites e custo previsto. Custos de produção, tarifas Meta/Pix, hospedagem e licenças serão avaliados somente após validação e aprovação. Cliente pode consultar assinatura desde o pré-lançamento, mas ativação depende da homologação. Não prometer operação real gratuita indefinidamente.
 
 ## Próxima sessão
-Marco 01/12: fundação local entregue; aceite do repositório privado e Docker pendente. Em 06/12/2026, backup original conferido e 21 testes locais reexecutados com sucesso. Repositório privado não encontrado pela conexão; concluir configuração e aceite antes de iniciar Marco 02. Incluir contrato, SLA, termos e privacidade antes do primeiro piloto. Não ativar cobrança, números reais, deploy comercial ou publicar credenciais. 
+Marco 01/12: fundação local entregue; aceite do repositório privado e Docker pendente. Em 06/12/2026, backup original conferido e 21 testes locais reexecutados com sucesso. Repositório privado criado e acesso confirmado; versionamento integral da base e validação do Docker permanecem pendentes antes de iniciar Marco 02. Incluir contrato, SLA, termos e privacidade antes do primeiro piloto. Não ativar cobrança, números reais, deploy comercial ou publicar credenciais. 
