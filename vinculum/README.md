@@ -1,0 +1,41 @@
+# Vinculum — Connection & Automation
+K&G Vision · conceito em desenvolvimento · 2026-12-06
+
+**Estado:** apresentação estática e simulações fictícias. Não é um produto operacional, não recebe pagamentos, nem mensagens reais. Nenhum cliente ou integração foi homologado.
+
+## Visão
+Motor multissetorial configurável: alimentação, manutenção/reparos, assistência técnica, varejo, agendamentos e operações. Uma única base de código com módulos e isolamento por empresa; não criar um bot independente por contrato. Atendimento no WhatsApp oficial, painel web para operadores, intervenção humana sempre disponível.
+
+## Roadmap — executar um marco por vez
+| Marco | Entrega | Critério de saída |
+|---|---|---|
+| 01 | Arquitetura, requisitos, repositório privado, ambiente local, Docker, configuração de exemplo | Ambiente reproduzível e dados fictícios; nenhum segredo no Git |
+| 02 | Base FastAPI/PostgreSQL, autenticação, empresas, usuários, permissões | Testes de isolamento entre empresas e acesso por função |
+| 03 | Motor de conversas e estados, catálogo/serviços, filas, auditoria | Fluxos determinísticos, recuperação de sessão, mensagens duplicadas tratadas |
+| 04 | Meta Cloud API em sandbox, webhook HTTPS, assinatura e envio | Mensagem de teste recebida e respondida; deduplicação, opt-in, janela e templates avaliados |
+| 05 | Módulo alimentação: carrinho, adicionais, disponibilidade, entrega/retirada, taxa por região | Pedidos completos e totais validados; fora de área tratado |
+| 06 | Módulo serviços/reparos: chamado, fotos, triagem, orçamento, aprovação, OS, agenda | Ciclo completo com aprovação humana; anexos privados; sem diagnóstico inventado |
+| 07 | Painel web responsivo, gestão de catálogo, filas, responsáveis, status, atendimento humano | Operador finaliza pedidos e chamados; cliente recebe atualização simulada |
+| 08 | Pix por conta do estabelecimento, sandbox, webhook, conciliação, cancelamento | Valor e identificador conferidos no provedor; idempotência; nenhum comprovante aceito como confirmação |
+| 09 | Logística, endereços, agenda, notificações, relatórios e custos | Regras editáveis; falhas de integração tratadas; alertas e métricas |
+| 10 | Produção: hospedagem autorizada, TLS, segredos, backups, LGPD, segurança, restauração | Testes de carga, isolamento, restauração, revisão de privacidade e resposta a incidentes |
+| 11 | Pilotos: 1 negócio alimentar e 1 de manutenção, autorizados | Treinamento, aceite, monitoramento, feedback, custo por cliente e fluxo manual de contingência |
+| 12 | Onboarding replicável, contratos, precificação, documentação, suporte, expansão | Homologação, margem positiva, critérios comerciais e operacionais aprovados |
+
+## Guia de implantação desde zero (planejado)
+- Kaio: criar/autorizar conta GitHub e repositório privado `vinculum`, Meta Developers/Business Portfolio, escolher número de teste e depois número comercial, confirmar permissões e verificações oficiais. Assistente: preparar código, instruções de cliques, variáveis de ambiente sem valores reais, Docker, testes e scripts.
+- Meta: começar no número de teste, nunca migrar linha de cliente sem autorização; validar Embedded Signup/Coexistence e requisitos de fornecedor de tecnologia antes de conectar empresas. Não usar bots não oficiais do WhatsApp Web. Janela de atendimento, templates, tarifas e limites devem ser confirmados na documentação oficial.
+- Infraestrutura: servidor ou PaaS com HTTPS e armazenamento persistente; separar homologação e produção. PostgreSQL; fila persistente; segredo só em cofre/variáveis protegidas. Usar motor próprio como padrão; n8n somente se licença comercial permitir. GitHub Pages apenas para apresentação técnica sem operação comercial. 
+- Pagamento: conta e recebimento do estabelecimento; API Pix por provedor autorizado, webhook autenticado e consulta do status real no provedor. Não armazenar cartões. Confirmar requisitos e tarifas antes de produção.
+- Implantação por cliente: autorização e contrato, conta/número oficial, cadastro de catálogo e serviços, preços/horários/área, regras de frete/agendamento/SLA, dados de pagamento, papéis, templates, teste ponta a ponta, treinamento e aceite. Dados reais só após segurança e privacidade aprovadas.
+- Segurança: minimização e retenção, isolamento, acesso por papel, revogação, anexos privados, backups restauráveis, trilhas de auditoria, atendimento humano, limites, proteção de webhooks e prevenção de duplicidade.
+- Preço: em validação interna, não publicar tabela nem prometer gratuidade. Calcular custo fixo, consumo de API, suporte, impostos e margem antes de ofertar.
+
+## Referências oficiais
+- https://developers.facebook.com/docs/whatsapp/
+- https://business.facebook.com/
+- https://www.mercadopago.com.br/developers/pt
+- https://docs.github.com/pt/pages/getting-started-with-github-pages/github-pages-limits
+
+## Próxima sessão
+Executar somente Marco 01/12. Criar README técnico privado, arquitetura, modelo de dados, ADRs, ambiente local e testes base; registrar comandos para usuário iniciante, evidências, pendências e checkpoint. Não ativar cobrança, números reais, deploy comercial ou publicar credenciais. 
