@@ -37,5 +37,9 @@ Motor multissetorial configurável: alimentação, manutenção/reparos, assist�
 - https://www.mercadopago.com.br/developers/pt
 - https://docs.github.com/pt/pages/getting-started-with-github-pages/github-pages-limits
 
+## Política de investimento — desenvolvimento a custo adicional zero
+
+Usar ferramentas gratuitas, execução local, dados fictícios e sandboxes oficiais dentro das cotas gratuitas confirmadas. Sem VPS pago, domínio pago, assinaturas de terceiros, saldo de API, cobrança de cartão ou upgrade automático sem autorização explícita. Quando um serviço exigir cobrança, bloquear a integração real e usar mock local; registrar alternativa, limites e custo previsto. Custos de produção, tarifas Meta/Pix, hospedagem e licenças serão avaliados somente após validação e aprovação. Cliente pode consultar assinatura desde o pré-lançamento, mas ativação depende da homologação. Não prometer operação real gratuita indefinidamente.
+
 ## Próxima sessão
 Executar somente Marco 01/12. Criar README técnico privado, arquitetura, modelo de dados, ADRs, ambiente local e testes base; registrar comandos para usuário iniciante, evidências, pendências e checkpoint. Não ativar cobrança, números reais, deploy comercial ou publicar credenciais. 
