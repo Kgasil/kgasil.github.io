@@ -4,11 +4,13 @@
 
 **Integração e transformação | Engineering for operational excellence**
 
-*by K&G Vision · GRAAL*
+*by K&G Vision · Independent creation*
 
 [Site oficial / Website](https://kgasil.github.io/nexus/) · [Nexus Lab / Interactive demo](https://kgasil.github.io/nexus/#demo) · [Portfólio / Portfolio](https://kgasil.github.io/portfolio/) · [English](#english)
 
 ## Português
+
+Nexus é uma criação independente da K&G Vision, não integrante do ecossistema GRAAL. A metodologia pode orientar seu desenvolvimento sem definir sua identidade organizacional.
 
 O Nexus é uma iniciativa de engenharia de processos e automação empresarial voltada à padronização de propostas técnicas, organização de solicitações, composição de custos e rastreabilidade operacional. A proposta nasceu da aplicação da metodologia GRAAL a um contexto de orçamentação de serviços técnicos e industriais.
 
@@ -31,6 +33,8 @@ Os valores, horas, documentos e resultados são ilustrativos, sem validade comer
 Engenharia de serviços, manutenção industrial, operações comerciais, orçamentação técnica, backoffice, assistência técnica e processos de aprovação empresarial. A adaptação depende de diagnóstico, autorização e validação de requisitos.
 
 ## English
+
+Nexus is an independent creation by K&G Vision, not part of the five-pillar GRAAL ecosystem.
 
 Nexus is a business process engineering and automation initiative by K&G Vision, designed around technical proposals, request management, cost composition, review and operational traceability.
 
