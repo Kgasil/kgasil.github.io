@@ -23,6 +23,16 @@
 
 
 
+
+## Projetos empresariais / Enterprise projects
+
+| Projeto / Project | Apresentação / Presentation | README público / Public README |
+| --- | --- | --- |
+| **Nexus** — Integration & Transformation | [Site](https://kgasil.github.io/nexus/) | [Documentação / Overview](https://github.com/Kgasil/kgasil.github.io/tree/main/nexus) |
+| **Vinculum** — Connection & Automation | [Site](https://kgasil.github.io/vinculum/) | [Documentação / Overview](https://github.com/Kgasil/kgasil.github.io/tree/main/vinculum) |
+
+Código operacional privado; demonstrações públicas ilustrativas. / Private operational source; illustrative public demonstrations.
+
 <!-- kg-nexus-case-v1 -->
 ## Nexus — Resultado empresarial do GRAAL / GRAAL enterprise outcome
 
