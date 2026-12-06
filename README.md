@@ -198,3 +198,12 @@ O catálogo é a referência institucional para o estado atual; registros histó
 [Relatório final do segundo ciclo / Cycle 02 final report](docs/technical-excellence-cycle-02-step-08.md) — evidências comparáveis, limites e prioridades; sem certificação ou aprovação integral de distribuição / comparable evidence, limitations and priorities; no certification or full release approval.
 
 [Relatório final do terceiro ciclo / Cycle 03 final report](docs/final-acceptance-cycle-03-step-08.md) — consolidação prática, demonstrações comerciais, evidências e bloqueios restantes / practical consolidation, commercial demonstrations, evidence and remaining gates. No full product acceptance.
+
+<!-- kg-vinculum-20261206 -->
+## Vinculum — Connection & Automation
+
+Automação multissetorial pelo WhatsApp: vendas, manutenção, reparos e agendamentos. Demonstração conceitual; consultas comerciais abertas, implantação após validação. / Multi-industry WhatsApp automation: sales, maintenance, repairs and scheduling. Concept demo; business inquiries open, deployment after validation.
+
+Frente comercial transversal, sem alterar os cinco pilares GRAAL nem seus estados de segurança. / Cross-cutting commercial initiative; existing GRAAL pillars and security statuses unchanged.
+
+[Site / Website](https://kgasil.github.io/vinculum/) · [Roadmap](https://github.com/Kgasil/kgasil.github.io/blob/main/vinculum/README.md)
