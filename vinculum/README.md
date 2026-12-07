@@ -31,6 +31,23 @@ O Vinculum é uma iniciativa comercial multissetorial de automação empresarial
 
 **Estado atual:** pré-lançamento; apresentação e demonstrações fictícias disponíveis, consultas comerciais abertas. Ativação, escopo, preços e prazo de implantação dependem de validação técnica e proposta acordada. Nenhuma integração real ou resultado comercial foi homologado.
 
+## Vinculum Connect — demonstrações comerciais personalizáveis
+
+Base White Label de demonstração privada, independente do candidato operacional em homologação. Permite adaptar identidade visual, serviços, perguntas, materiais, equipe e etapas comerciais para cada organização, sem publicar dados ou propostas de clientes.
+
+| Jornada demonstrativa | Recursos |
+| --- | --- |
+| Recepção | Menu WhatsApp, perguntas frequentes, materiais, formulário rápido, contatos recorrentes e prevenção de duplicidade |
+| Agenda | Pré-agendamento, atendimento imediato conforme disponibilidade, confirmação, lembretes e reagendamento simulados |
+| Equipe | Perfis demonstrativos de gestão, SDR e closer; presença, filas, cronômetro e qualificação |
+| Negociação | Carta-proposta editável, CPF/CNPJ fictícios, TXT, impressão para PDF e registro de envio |
+| Relacionamento | Acompanhamento de oportunidades, onboarding, suporte, satisfação e cancelamento de mensagens |
+| Gestão | Indicadores de comunicação e operação; interface responsiva, temas claro e escuro |
+
+**Limites:** protótipo HTML local com dados fictícios e relógio de demonstração; autenticação, filas, presença, mensagens e agenda não são sincronizadas entre dispositivos. Integração real com Meta, templates, WhatsApp Flows, envio de documentos, notificações, segurança, armazenamento e demais serviços depende de autorização e homologação. Nenhum cliente, contrato ativo ou resultado comercial é presumido. A oferta e os custos são definidos individualmente. Demonstrações privadas sob solicitação; a base e os materiais personalizados não serão publicados.
+
+A jornada comercial é configurável por negócio. O atendimento humano agendado neste cenário faz parte do serviço comercial, sem modificar a política de contingência dos demais módulos. Este protótipo não altera a sequência do roadmap operacional, a homologação do Marco 07, o bloqueio da Meta, o Marco 09 Delivery ou a política de investimento adicional zero no desenvolvimento.
+
 ## English
 
 Vinculum is an independent creation by K&G Vision, outside the five-pillar GRAAL ecosystem, alongside Nexus.
@@ -38,6 +55,8 @@ Vinculum is an independent creation by K&G Vision, outside the five-pillar GRAAL
 Vinculum is a multi-industry commercial automation initiative by K&G Vision. It aims to connect customer conversations on WhatsApp with business operations through configurable workflows for retail, food service, maintenance, repair, appointments and enterprise requests.
 
 Planned capabilities include product and service catalogs, orders, work orders, scheduling, optional discount coupons with date and redemption limits, payment-provider integration, operational dashboards and exceptional human escalation. Enterprise integration and governance are future goals. Public demonstrations are illustrative; no live deployment or payment processing is available through this site. Business inquiries are open, with activation subject to technical acceptance and agreed terms.
+
+**Vinculum Connect:** a private, reusable white-label sales demonstration for WhatsApp reception, FAQs, forms, scheduling, immediate contact, simulated team presence, SDR qualification, closer handoff, proposals, follow-up, onboarding and support. Customer-specific prototypes remain private. No live Meta integration, production authentication, cross-device synchronization or commercial results are claimed. The existing engineering roadmap and release gates remain unchanged.
 
 ## Contact / Contato
 
