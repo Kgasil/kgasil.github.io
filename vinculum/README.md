@@ -20,7 +20,7 @@ O Vinculum é uma iniciativa comercial multissetorial de automação empresarial
 | Services | Manutenção, reparos, orçamentos e ordens de serviço |
 | Schedule | Agendamentos e confirmações |
 | Finance | Pix por provedor autorizado e conciliação |
-| Support | Atendimento, triagem e transferência para um humano |
+| Support | Atendimento automatizado, triagem e intervenção humana excepcional |
 | Insights | Indicadores e relatórios de operação |
 | Enterprise | Integrações e governança corporativa sob avaliação |
 
@@ -36,7 +36,7 @@ Vinculum is an independent creation by K&G Vision, outside the five-pillar GRAAL
 
 Vinculum is a multi-industry commercial automation initiative by K&G Vision. It aims to connect customer conversations on WhatsApp with business operations through configurable workflows for retail, food service, maintenance, repair, appointments and enterprise requests.
 
-Planned capabilities include product and service catalogs, orders, work orders, scheduling, optional discount coupons with date and redemption limits, payment-provider integration, operational dashboards and human handoff. Enterprise integration and governance are future goals. Public demonstrations are illustrative; no live deployment or payment processing is available through this site. Business inquiries are open, with activation subject to technical acceptance and agreed terms.
+Planned capabilities include product and service catalogs, orders, work orders, scheduling, optional discount coupons with date and redemption limits, payment-provider integration, operational dashboards and exceptional human escalation. Enterprise integration and governance are future goals. Public demonstrations are illustrative; no live deployment or payment processing is available through this site. Business inquiries are open, with activation subject to technical acceptance and agreed terms.
 
 ## Contact / Contato
 
@@ -51,7 +51,7 @@ O código operacional permanece privado. Esta documentação pública apresenta 
 **Estado:** apresentação estática e simulações fictícias. Não é um produto operacional, não recebe pagamentos, nem mensagens reais. Nenhum cliente ou integração foi homologado.
 
 ## Visão
-Motor multissetorial configurável: alimentação, manutenção/reparos, assistência técnica, varejo, agendamentos e operações. Uma única base de código com módulos e isolamento por empresa; não criar um bot independente por contrato. Atendimento no WhatsApp oficial, painel web para operadores, intervenção humana sempre disponível.
+Motor multissetorial configurável: alimentação, manutenção/reparos, assistência técnica, varejo, agendamentos e operações. Uma única base de código com módulos e isolamento por empresa; não criar um bot independente por contrato. Atendimento no WhatsApp oficial, painel web para operadores, intervenção humana como contingência, sem opção padrão no menu inicial.
 
 ## Roadmap — executar um marco por vez
 | Marco | Entrega | Critério de saída |
@@ -68,6 +68,16 @@ Motor multissetorial configurável: alimentação, manutenção/reparos, assist�
 | 10 | Produção: hospedagem autorizada, TLS, segredos, backups, LGPD, segurança, restauração | Testes de carga, isolamento, restauração, revisão de privacidade e resposta a incidentes |
 | 11 | Pilotos: 1 negócio alimentar e 1 de manutenção, autorizados | Treinamento, aceite, monitoramento, feedback, custo por cliente e fluxo manual de contingência |
 | 12 | Onboarding replicável, contratos, precificação, documentação, suporte, expansão | Homologação, margem positiva, critérios comerciais e operacionais aprovados |
+
+## Política de atendimento automatizado e contingência
+
+- Automação como padrão: menus e fluxos não oferecem atendimento humano como uma opção inicial de rotina.
+- Escalonar para um responsável quando a IA ou o motor não puder responder com segurança e precisão, após esclarecimento razoável; quando houver exceção que exija autorização; ou quando identificar risco à integridade física, segurança ou emergência. Não inventar respostas, diagnósticos ou instruções de risco.
+- Em risco imediato, priorizar segurança e orientar a procurar assistência de emergência adequada, sem depender de uma fila de atendimento. Avisar que o Vinculum não é serviço de emergência.
+- Transferir contexto mínimo necessário, prioridade e motivo; não prometer resposta imediata nem que há operador disponível. Preservar possibilidade de solicitar revisão humana quando necessária, inclusive para direitos e acessibilidade, sem transformar isso em opção padrão do menu.
+- Marco 03: motor determinístico, transferência interna mantida; não há classificador de IA nem detecção automática de risco homologados. Marco 04 e posteriores: integrar regras de contingência antes de ativar conversas reais; testar desconhecimento, risco, indisponibilidade de operador e falso positivo. IA futura não poderá autorizar pagamentos, descontos ou alterações fora das regras do servidor.
+- English: automation-first menus; exceptional escalation for unresolved requests, safety risks or necessary human authorization. No automatic safety classifier has been validated yet.
+- Español: automatización prioritaria; escalamiento excepcional por casos no resueltos, riesgos de seguridad o autorización humana necesaria. No se ha validado un clasificador automático de riesgos.
 
 ## Cupons promocionais — requisito complementar (Marco 05, integração Marco 08)
 
