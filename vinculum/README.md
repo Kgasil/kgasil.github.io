@@ -17,6 +17,7 @@ O Vinculum é uma iniciativa comercial multissetorial de automação empresarial
 | Módulo planejado | Aplicação |
 | --- | --- |
 | Commerce | Catálogo, carrinho, pedidos, entrega e cupons |
+| Delivery | Fila de entregas, painel do entregador, navegação, rastreamento e logística |
 | Services | Manutenção, reparos, orçamentos e ordens de serviço |
 | Schedule | Agendamentos e confirmações |
 | Finance | Pix por provedor autorizado e conciliação |
@@ -64,10 +65,34 @@ Motor multissetorial configurável: alimentação, manutenção/reparos, assist�
 | 06 | Módulo serviços/reparos: chamado, fotos, triagem, orçamento, aprovação, OS, agenda | Ciclo completo com aprovação humana; anexos privados; sem diagnóstico inventado |
 | 07 | Painel web responsivo, gestão de catálogo, filas, responsáveis, status, atendimento humano | Operador finaliza pedidos e chamados; cliente recebe atualização simulada |
 | 08 | Pix por conta do estabelecimento, sandbox, webhook, conciliação, cancelamento | Valor e identificador conferidos no provedor; idempotência; nenhum comprovante aceito como confirmação |
-| 09 | Logística, endereços, agenda, notificações, relatórios e custos | Regras editáveis; falhas de integração tratadas; alertas e métricas |
+| 09 | Vinculum Delivery: logística, fila, entregadores, navegação, rastreamento, rotas, endereços, agenda, notificações, relatórios e custos | Fluxo de entrega sintético completo; isolamento, links temporários, privacidade, regras editáveis, contingência, métricas e integrações simuladas aprovadas |
 | 10 | Produção: hospedagem autorizada, TLS, segredos, backups, LGPD, segurança, restauração | Testes de carga, isolamento, restauração, revisão de privacidade e resposta a incidentes |
 | 11 | Pilotos: 1 negócio alimentar e 1 de manutenção, autorizados | Treinamento, aceite, monitoramento, feedback, custo por cliente e fluxo manual de contingência |
-| 12 | Onboarding replicável, contratos, precificação, documentação, suporte, expansão | Homologação, margem positiva, critérios comerciais e operacionais aprovados |
+| 12 | Onboarding replicável, contratos, precificação, documentação, suporte, expansão; avaliação futura de app de entregador | Homologação, margem positiva, critérios comerciais e operacionais aprovados; app condicionado a autorização e validação |
+
+## Vinculum Delivery — gestão e inteligência de entregas (Marco 09)
+
+**Requisito aprovado em 07/12/2026; planejado, não implementado.** Módulo nativo do Vinculum, opcional por estabelecimento, integrado a Commerce, Services, Finance e Insights quando aplicável. Não é um novo pilar do GRAAL nem um produto separado. Prioridade web responsiva/mobile-first, com aplicativo futuro.
+
+### Escopo e sequência interna do Marco 09
+
+| Fase | Entrega | Critério de saída |
+| --- | --- | --- |
+| 09.1 | Cadastro de entregadores próprios/terceirizados, disponibilidade, papéis e fila de pedidos prontos para retirada | Isolamento por empresa; entregador visualiza apenas suas entregas; atribuição manual ou automática configurável e sem duplicidade |
+| 09.2 | Painel mobile-first: lista ordenada, endereço, instruções, retirada, entrega, ocorrências, reatribuição e comprovante/código opcional | Transições auditadas e idempotentes, tratamento de cancelamento, devolução, falta de internet e atualização tardia; código de entrega protegido e limitado |
+| 09.3 | Navegação externa pelo Google Maps URLs; destino e pontos intermediários quando suportados | Abrir rotas com endereços corretos, sem chave/faturamento para URLs; alternativa de copiar endereço; nenhuma cobrança ativada |
+| 09.4 | Vinculum Tracking: link individual temporário por pedido, localização autorizada durante entrega, status e horário da última atualização | Cliente acompanha sem conta; link revogável e de alta entropia; expiração, isolamento, GPS negado/desatualizado e encerramento do compartilhamento testados; nenhum endereço de outros clientes exposto |
+| 09.5 | Fila inteligente: agrupar destinos e recomendar sequência considerando distância, janela de entrega, preparação, capacidade, prioridade e restrições | Comparar com ordem de chegada em cenários sintéticos; permitir ajuste humano seguro; não apresentar estimativas sem fonte nem garantir economia |
+| 09.6 | Central logística: frete, repasses, ocorrências, histórico, indicadores, custos e conciliação com pedidos | Regras configuráveis, registros transacionais, reconciliação e relatórios sem exposição desnecessária de dados pessoais |
+| 09.7 | Adaptadores opcionais Uber Direct e 99Entrega; mapas/rotas integrados quando autorizados | Mocks gratuitos primeiro; validar disponibilidade, documentação oficial, contrato, autorização, custos, autenticação de webhooks, deduplicação e status antes de qualquer integração real |
+
+**Jornada:** pedido pronto → fila → atribuição → retirada → navegação → rastreamento do pedido → entrega confirmada ou ocorrência → encerramento e métricas. O cliente poderá abrir o link no próprio pedido e, quando a Meta estiver homologada, recebê-lo pelo WhatsApp. Em entregas terceirizadas, utilizar o link oficial do provedor quando disponível. Não confundir serviços de corrida de passageiros com APIs de entrega; não contratar corridas nem enviar dados reais sem autorização.
+
+**Privacidade e segurança:** geolocalização apenas com permissão do dispositivo, finalidade informada e base legal avaliada; compartilhamento somente durante a entrega autorizada; acesso restrito, revogação, retenção mínima configurada conforme finalidade, trilha de auditoria sem coordenadas sensíveis desnecessárias; links não indexáveis e sem IDs previsíveis. Bloquear acesso cruzado entre empresas, pedidos e entregadores. Não expor a fila completa ao consumidor. Não exigir interação do condutor enquanto dirige. O GPS web pode parar com navegador em segundo plano ou tela bloqueada: exibir posição e hora da última atualização, indicar ausência de sinal e nunca simular localização ao vivo. Aplicativo Android/iOS e GPS em segundo plano ficam na expansão futura do Marco 12, sujeitos a permissões e homologação.
+
+**Custo adicional zero no desenvolvimento:** Google Maps URLs e dados sintéticos como padrão, GPS web em ambiente autorizado, mapas de demonstração e mocks. Serviços de mapas, otimização com trânsito/ETA, infraestrutura em produção, Uber Direct, 99Entrega, WhatsApp e publicação mobile ficam condicionados a cotas, termos e autorização explícita. Não prometer operação gratuita indefinida. A integração Meta continua bloqueada até homologação externa. Sem cobrança, sem dados reais, sem deploy e sem contratação nesta etapa.
+
+**English:** Planned native delivery module at milestone 09: courier accounts, order queue, mobile-first dispatch, external navigation, temporary customer tracking links, permission-based GPS, route suggestions, logistics metrics, and optional delivery-provider adapters. Live integrations and background tracking require separate validation; no additional development spending without explicit approval.
 
 ## Política de atendimento automatizado e contingência
 
@@ -109,4 +134,4 @@ Motor multissetorial configurável: alimentação, manutenção/reparos, assist�
 Usar ferramentas gratuitas, execução local, dados fictícios e sandboxes oficiais dentro das cotas gratuitas confirmadas. Sem VPS pago, domínio pago, assinaturas de terceiros, saldo de API, cobrança de cartão ou upgrade automático sem autorização explícita. Quando um serviço exigir cobrança, bloquear a integração real e usar mock local; registrar alternativa, limites e custo previsto. Custos de produção, tarifas Meta/Pix, hospedagem e licenças serão avaliados somente após validação e aprovação. Cliente pode consultar assinatura desde o pré-lançamento, mas ativação depende da homologação. Não prometer operação real gratuita indefinidamente.
 
 ## Próxima sessão
-Marco 01/12: fundação local entregue; aceite do repositório privado e Docker pendente. Em 06/12/2026, backup original conferido e 21 testes locais reexecutados com sucesso. Repositório privado criado e acesso confirmado; versionamento integral da base e validação do Docker permanecem pendentes antes de iniciar Marco 02. Incluir contrato, SLA, termos e privacidade antes do primeiro piloto. Não ativar cobrança, números reais, deploy comercial ou publicar credenciais. 
+Em 07/12/2026: desenvolvimento em homologação técnica do Marco 07, com Marcos 01–06 avançados conforme registros privados de aceite e ressalvas. Marco 08 condicionado à conclusão ou adiamento explícito das pendências M07. Delivery planejado para M09; não antecipar implementação. Homologação externa Meta permanece pendente. Incluir contrato, SLA, termos e privacidade antes do primeiro piloto. Não ativar cobrança, números reais, deploy comercial ou publicar credenciais. 
