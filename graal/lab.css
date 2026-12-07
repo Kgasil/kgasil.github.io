@@ -12,3 +12,13 @@ nav.kg-solutions-bar a img{display:block!important;flex:none!important;width:20p
 nav.kg-solutions-bar a:hover{border-color:#53687F!important;background:#2A3D52!important}
 nav.kg-solutions-bar a:focus-visible{outline:2px solid currentColor!important;outline-offset:-2px!important}
 @media(max-width:480px){nav.kg-solutions-bar .kg-solutions-inner{gap:2px 4px!important;padding:3px 8px!important}nav.kg-solutions-bar .kg-solutions-label{font-size:10px!important;margin-right:0!important}nav.kg-solutions-bar a{min-height:34px!important;padding:4px 7px!important}nav.kg-solutions-bar a img{width:17px!important;height:17px!important}}
+
+/* Institutional home link above the separate GRAAL and business navigation. */
+.kg-institution-top{display:flex!important;box-sizing:border-box!important;align-items:center!important;justify-content:center!important;width:100%!important;min-height:64px!important;padding:10px 16px!important;margin:0!important;background:#101B2B!important;border-bottom:1px solid #30445D!important}
+.kg-institution-top .kg-institution-link{display:inline-flex!important;align-items:center!important;gap:10px!important;padding:4px 8px!important;margin:0!important;color:#EDF4FF!important;-webkit-text-fill-color:#EDF4FF!important;text-decoration:none!important;border-radius:8px!important;font:750 15px/1.15 system-ui,sans-serif!important}
+.kg-institution-top .kg-institution-link img{display:block!important;width:38px!important;height:42px!important;max-width:none!important;object-fit:contain!important;margin:0!important;flex:none!important}
+.kg-institution-top .kg-institution-link span{display:flex!important;flex-direction:column!important;align-items:center!important;gap:2px!important;letter-spacing:.05em!important}
+.kg-institution-top .kg-institution-link strong{font:800 21px/1.1 system-ui,sans-serif!important;letter-spacing:.05em!important}
+.kg-institution-top .kg-institution-link small{font:650 10px/1.1 system-ui,sans-serif!important;letter-spacing:.22em!important;color:#BED0E2!important;-webkit-text-fill-color:#BED0E2!important}
+.kg-institution-top .kg-institution-link:focus-visible{outline:2px solid #B8DBFF!important;outline-offset:2px!important}
+@media(max-width:480px){.kg-institution-top{min-height:58px!important;padding:7px 12px!important}.kg-institution-top .kg-institution-link img{width:34px!important;height:37px!important}}
