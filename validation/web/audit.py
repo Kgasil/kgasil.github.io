@@ -71,7 +71,8 @@ def check_static(root, repos):
             doc = Page(source)
             pages[url] = doc
             if not relative.startswith("portfolio/"):
-                if tuple(doc.nav) != NAMES:
+                expected_nav = NAMES[1:] if not prefix and relative == "index.html" else NAMES
+                if tuple(doc.nav) != expected_nav:
                     errors.append(f"{url}: unexpected ecosystem labels {doc.nav}")
                 # A restrictive CSP may require linked, repository-local CSS.
                 # Retain the same exact centering requirement and browser geometry gate.
