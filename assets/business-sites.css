@@ -44,12 +44,12 @@
 #criacoes .business-project .project-top img{width:112px;height:112px;object-fit:contain;display:block}
 #criacoes .business-project .project-top small{font-size:.67rem;letter-spacing:.13em;text-align:center;line-height:1.4}
 #criacoes .business-project .project-top strong{font-size:1.6rem;letter-spacing:.1em;line-height:1.15}
-#criacoes .business-project .project-body{display:flex;flex-direction:column;flex:1;padding:24px;gap:10px;background:#fff}
-#criacoes .business-project .phase{min-height:2.4em;margin:0;padding:0;border:0;font-size:.72rem;font-weight:700;color:#53647A}
-#criacoes .business-project h3{margin:0;color:#25334A}
-#criacoes .business-project p{margin:0 0 12px;flex:1}
-#criacoes .business-project .business-cta{display:flex;justify-content:center;align-items:center;min-height:44px;text-align:center;border:1px solid #bdcbd9;border-radius:9px;padding:10px 14px;text-decoration:none;font-weight:700;color:#25334A;margin-top:auto}
-#criacoes .business-project .business-cta:hover{background:#F0F4F7;border-color:#8296A9}
+#criacoes .business-project .project-body{display:flex;flex-direction:column;flex:1;padding:24px;gap:10px;background:#304258;color:#EDF4FF}
+#criacoes .business-project .phase{min-height:2.4em;margin:0;padding:0;border:0;font-size:.72rem;font-weight:700;color:#B9C9DB}
+#criacoes .business-project h3{margin:0;color:#EDF4FF}
+#criacoes .business-project p{margin:0 0 12px;flex:1;color:#D0DCEB}
+#criacoes .business-project .business-cta{display:flex;justify-content:center;align-items:center;min-height:44px;text-align:center;border:1px solid #8296A9;border-radius:9px;padding:10px 14px;text-decoration:none;font-weight:700;color:var(--card-accent);background:transparent;margin-top:auto}
+#criacoes .business-project .business-cta:hover{background:#24364B;border-color:var(--card-accent)}
 @media(max-width:700px){#criacoes .business-projects{grid-template-columns:1fr}#criacoes .business-project .project-top{min-height:200px}}
 
 /* Center the shared header on medium screens without crowding the language selector. */
