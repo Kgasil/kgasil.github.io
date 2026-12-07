@@ -71,7 +71,10 @@ def check_static(root, repos):
             doc = Page(source)
             pages[url] = doc
             if not relative.startswith("portfolio/"):
-                expected_nav = NAMES[1:] if not prefix and relative == "index.html" else NAMES
+                separate_brand = relative == "index.html" and (not prefix or prefix in PROJECTS) or not prefix and relative == "graal/index.html"
+                expected_nav = NAMES[1:] if separate_brand else NAMES
+                if separate_brand and not re.search(r'class="kg-(?:institution-link|project-brand)"[^>]*href="(?:https://kgasil\.github\.io/|#inicio)"|href="#inicio"[^>]*class="kg-project-brand"|<a class="kg-institution-link" href="https://kgasil\.github\.io/"', source):
+                    errors.append(f"{url}: separate institutional brand missing")
                 if tuple(doc.nav) != expected_nav:
                     errors.append(f"{url}: unexpected ecosystem labels {doc.nav}")
                 # A restrictive CSP may require linked, repository-local CSS.
