@@ -4,7 +4,7 @@
 
 **Intelligence Without Boundaries. Engineered for Trust.**
 
-[Site institucional / Website](https://kgasil.github.io/) · [Português](#português) · [English](#english) · [Soluções / Solutions](#soluções-empresariais--business-solutions) · [Distribuição / Distribution](https://kgasil.github.io/distribuicao.html)
+[Site institucional / Website](https://kgasil.github.io/) · [Português](#português) · [English](#english) · [Soluções / Solutions](#frutos-do-graal--fruits-of-graal) · [Distribuição / Distribution](https://kgasil.github.io/distribuicao.html)
 
 ## Português
 
@@ -29,7 +29,7 @@ K&G Vision is an independent technology initiative focused on process engineerin
 
 [Metodologia / Methodology](https://kgasil.github.io/#graal) · [Laboratório integrado / Integrated lab](https://kgasil.github.io/graal/) · [Catálogo de componentes / Component catalog](docs/graal-catalog.md)
 
-## Soluções empresariais / Business solutions
+## Frutos do GRAAL / Fruits of GRAAL
 
 Criações independentes da marca, fora dos cinco pilares do GRAAL. / Independent creations by the brand, outside the five GRAAL pillars.
 
@@ -50,6 +50,14 @@ Criações independentes da marca, fora dos cinco pilares do GRAAL. / Independen
 Solicite uma demonstração personalizada pelo [contato empresarial](https://kgasil.github.io/#contato). Nenhuma relação comercial ativa é presumida; marcas, referências e resultados de clientes só serão divulgados mediante autorização. / Request a personalized demonstration through [business inquiries](https://kgasil.github.io/#contato). Active commercial relationships are not assumed; customer references require authorization.
 
 Ambas as demonstrações são ilustrativas; o código operacional e os dados empresariais permanecem privados. / Both demos are illustrative; operational source and business data remain private.
+
+## Evolução dos projetos / Product development — 08/12/2026
+
+**Nexus:** Nexus reúne engenharia de propostas técnicas, solicitações com SLA, bibliotecas de peças e serviços, composição de custos, revisões e aprovação. O Knowledge Lab amplia a pesquisa de documentação técnica HVAC; o ambiente operacional permanece privado e em homologação. / Nexus combines technical proposal engineering, SLA-based requests, parts and service libraries, cost composition, revisions and approval. The Knowledge Lab expands HVAC technical documentation research; the operational environment remains private and under validation.
+
+**Vinculum:** Vinculum conecta atendimento, comércio, serviços, agenda, finanças e logística em uma plataforma multissetorial. O desenvolvimento avança para integrar motor, experiência, controle e rastreamento, com painel responsivo e acompanhamento de consumo e faturas previsto. WhatsApp, Pix e entregas reais dependem de homologação. / Vinculum connects customer service, commerce, services, scheduling, finance and logistics in one multi-industry platform. Development is moving toward an integrated engine, experience, control and tracking, with a responsive dashboard and planned usage and invoice monitoring. Live WhatsApp, Pix and delivery depend on acceptance.
+
+A homologação consolidada e o uso em produção não são presumidos. / Consolidated acceptance and production use are not assumed.
 
 ## Disponibilidade e segurança / Availability and security
 
