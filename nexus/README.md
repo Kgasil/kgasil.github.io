@@ -22,6 +22,14 @@ O Nexus é uma iniciativa de engenharia de processos e automação empresarial v
 - Apoio à composição de custos e acompanhamento de prazos.
 - Revisão humana, controle de acesso e rastreabilidade de alterações.
 
+### Evolução — 08/12/2026
+
+**Rev09:** fluxo integrado de solicitações, SLA, bibliotecas, composição de custos, revisão, aprovação, acompanhamento e permissões. A homologação do ambiente privado permanece em andamento.
+
+**HVAC Knowledge Lab:** pesquisa e organização de documentação técnica, modelos, peças, kits e fontes de referência, com separação de nomenclaturas e rastreabilidade. Acervo e dados operacionais privados; não há promessa de cobertura completa ou validação de fabricante.
+
+**English:** Rev09 targets an integrated quotation workflow; the Knowledge Lab focuses on traceable HVAC documentation and parts research. Private validation remains ongoing.
+
 ### Nexus Lab — demonstração pública
 
 O laboratório apresenta uma versão exclusivamente demonstrativa, com dados fictícios, criação de demandas, filtros, composição didática de atividades, checklist de validação, revisões, indicadores e exportações TXT/CSV. A experiência roda no navegador e não possui conexão com a aplicação operacional privada.
