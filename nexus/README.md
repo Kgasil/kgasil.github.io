@@ -30,6 +30,23 @@ O Nexus é uma iniciativa de engenharia de processos e automação empresarial v
 
 **English:** Rev09 targets an integrated quotation workflow; the Knowledge Lab focuses on traceable HVAC documentation and parts research. Private validation remains ongoing.
 
+### Arquitetura de produto — Rev09 e Knowledge Lab
+
+O Nexus é concebido como duas frentes complementares de engenharia:
+
+| Frente | Escopo |
+| --- | --- |
+| Nexus Rev09 | Gerador de propostas, custos, escopos, equipamentos, logística, solicitações, SLA, revisões e aprovações |
+| HVAC Knowledge Lab | Pesquisa documental Hitachi e YORK, montagem de modelos, referências de peças e kits, rastreabilidade e validação de fontes |
+
+**Workspace Rev09:** lobby planejado com 15 ferramentas em três grupos: Orçamentos (Novo orçamento, Histórico, Autofill); Bibliotecas e consultas (Clientes, Peças e kits, Catálogos, Fornecedores, Serviços terceirizados, Limite de crédito); Solicitações e operações (Solicitar orçamento, Solicitar cadastro de cliente, Demais solicitações, Meu espaço, Central de operações, Central de orçamentos).
+
+**Fluxo previsto:** Novo → Em andamento → Rascunho para aprovação → Aprovado. Revisões vinculadas, ajustes, responsáveis, controle por papel e SLA configurável. O gerador e o conhecimento técnico são complementares; a integração do acervo privado é uma meta, não uma função pública disponível.
+
+**Knowledge Lab:** documentação por família e modelo, referências de fabricantes, distinção de nomenclaturas, deduplicação e resolução de divergências por evidência. Nenhuma promessa de cobertura integral, compatibilidade sem verificação ou catálogo público. Não substitui documentação oficial.
+
+**English:** The product vision combines an integrated quotation and operations workspace (15 planned tools across three groups, request-to-approval workflow) with a private HVAC documentation research lab focused initially on Hitachi and YORK. Integration and production validation remain pending.
+
 ### Nexus Lab — demonstração pública
 
 O laboratório apresenta uma versão exclusivamente demonstrativa, com dados fictícios, criação de demandas, filtros, composição didática de atividades, checklist de validação, revisões, indicadores e exportações TXT/CSV. A experiência roda no navegador e não possui conexão com a aplicação operacional privada.
