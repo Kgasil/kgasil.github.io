@@ -91,7 +91,7 @@ Motor multissetorial configurável: alimentação, manutenção/reparos, assist�
 
 ## Vinculum Delivery — gestão e inteligência de entregas (Marco 09)
 
-**Requisito aprovado em 07/12/2026; planejado, não implementado.** Módulo nativo do Vinculum, opcional por estabelecimento, integrado a Commerce, Services, Finance e Insights quando aplicável. Não é um novo pilar do GRAAL nem um produto separado. Prioridade web responsiva/mobile-first, com aplicativo futuro.
+**Requisito aprovado em 07/12/2026; desenvolvimento e testes sintéticos registrados em ambiente privado, sem liberação de produção.** Módulo nativo do Vinculum, opcional por estabelecimento, integrado a Commerce, Services, Finance e Insights quando aplicável. Não é um novo pilar do GRAAL nem um produto separado. Prioridade web responsiva/mobile-first, com aplicativo futuro.
 
 ### Escopo e sequência interna do Marco 09
 
@@ -152,5 +152,17 @@ Motor multissetorial configurável: alimentação, manutenção/reparos, assist�
 
 Usar ferramentas gratuitas, execução local, dados fictícios e sandboxes oficiais dentro das cotas gratuitas confirmadas. Sem VPS pago, domínio pago, assinaturas de terceiros, saldo de API, cobrança de cartão ou upgrade automático sem autorização explícita. Quando um serviço exigir cobrança, bloquear a integração real e usar mock local; registrar alternativa, limites e custo previsto. Custos de produção, tarifas Meta/Pix, hospedagem e licenças serão avaliados somente após validação e aprovação. Cliente pode consultar assinatura desde o pré-lançamento, mas ativação depende da homologação. Não prometer operação real gratuita indefinidamente.
 
-## Próxima sessão
-Em 07/12/2026: desenvolvimento em homologação técnica do Marco 07, com Marcos 01–06 avançados conforme registros privados de aceite e ressalvas. Marco 08 condicionado à conclusão ou adiamento explícito das pendências M07. Delivery planejado para M09; não antecipar implementação. Homologação externa Meta permanece pendente. Incluir contrato, SLA, termos e privacidade antes do primeiro piloto. Não ativar cobrança, números reais, deploy comercial ou publicar credenciais. 
+## Estado de desenvolvimento — 08/12/2026
+
+A trilha privada avançou além do M07: há candidatos dos Marcos 09–12 e refinamentos da Fase II, incluindo comércio, serviços, conciliação, Delivery e segurança. A validação consolidada da Fase II permanece pendente de confirmação; resultados anteriores não certificam o candidato atual.
+
+### Fase III — desenvolvimento integrado
+
+- **Engine:** motor multissetorial e regras operacionais.
+- **Experience:** interfaces responsivas mobile-first e desktop, conectadas às funções do motor.
+- **Control:** governança, permissões, indicadores, contratos, acompanhamento previsto de consumo, limites e faturas.
+- **Tracking:** logística, fila, navegação e acompanhamento por pedido com privacidade.
+
+A referência visual é o protótipo comercial aprovado, mantido privado. Executar o macro integrado antes dos refinamentos, finalizar auditoria e pendências da Fase II antes de promover código. Preservar backups, preços e regras comerciais aprovadas, sem publicar valores internos. Meta e Pix real, GPS real, cobrança e produção continuam bloqueados até autorização e homologação.
+
+**English:** Private candidates and Phase II refinements are recorded; consolidated acceptance remains unconfirmed. Phase III integrates Engine, Experience, Control and Tracking with a mobile-first interface. No live deployment, messaging, payment or billing is authorized.
