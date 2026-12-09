@@ -10,13 +10,17 @@
 
 Fazer uma única coisa excepcionalmente bem: assistência conversacional contextual em tempo real, compreendendo a tela autorizada e respondendo naturalmente por voz ou texto.
 
+Uma solução empresarial simples de assistência por IA que acompanha você, ajuda no desenvolvimento pessoal e profissional, esclarece dúvidas e apoia tarefas cotidianas, com voz e percepção da tela autorizada. Acessibilidade desde a concepção.
+
+A simple business AI assistance solution that stays with you, supports personal and professional growth, answers questions and helps with everyday tasks, using voice and authorized screen context. Accessibility by design.
+
 Iris é uma solução empresarial e pessoal independente do Aeris, Nexus e Vinculum. Destina-se a pessoas com e sem deficiência, profissionais e equipes. Jogos, programação, trabalho e estudos são contextos da mesma assistência, não módulos separados.
 
 ## Escopo previsto
 
 - Captura autorizada de tela ou janela e contexto visual atualizado.
-- Conversa contínua com interrupção natural e modo push-to-talk configurável.
-- Respostas por voz e texto, legendas, teclado e opções de acessibilidade.
+- Conversa contínua com interrupção natural e modo push-to-talk configurável por teclado ou botão de controle compatível, com restauração do atalho padrão. Suporte global e dispositivos dependem de homologação.
+- Respostas por voz e texto, legendas, navegação por teclado, texto ampliado, alto contraste, redução de animações, velocidade de fala e sinais sonoros opcionais.
 - Arquitetura multiprovedor: APIs pagas, franquias gratuitas e modelos locais compatíveis. Integrações especializadas de programação, inclusive Codex, dependem de interfaces oficialmente suportadas e validação.
 - Privacidade por padrão, pausa imediata, indicação de captura, limites de consumo e autorização explícita de gastos.
 
@@ -34,4 +38,4 @@ Lavanda fria #C5C3EF, lavanda luminosa #E0DFFF, off-white #F8F6F0, fundo grafite
 
 ## Estado
 
-Concepção inicial. Site e identidade institucional; não há aplicativo operacional, integração ativa, cobrança ou promessa de disponibilidade. Roadmap técnico será definido posteriormente. Nenhuma licença de código do aplicativo foi definida.
+Concepção inicial. Site, identidade institucional e protótipo HTML privado v02; não há aplicativo operacional, integração ativa, cobrança ou promessa de disponibilidade. Roadmap técnico será definido posteriormente. Nenhuma licença de código do aplicativo foi definida.
