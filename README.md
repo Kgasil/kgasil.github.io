@@ -33,19 +33,21 @@ K&G Vision is an independent technology initiative focused on process engineerin
 
 Criações independentes da marca, fora dos cinco pilares do GRAAL. / Independent creations by the brand, outside the five GRAAL pillars.
 
-| | **Nexus** | **Vinculum** |
-| :--- | :--- | :--- |
-| Identidade / Identity | <img src="nexus/assets/synergy.svg" width="110" alt="Nexus — Sinergia"> | <img src="vinculum/assets/vinculum.svg" width="110" alt="Vinculum"> |
-| Assinatura / Tagline | Integration & Transformation | Connection & Automation |
-| Aplicação / Application | Propostas técnicas, solicitações, revisões e rastreabilidade / Technical proposals, requests, reviews and traceability | Atendimento, vendas, serviços e agendamentos pelo WhatsApp / WhatsApp customer service, sales, services and appointments |
-| Estado público / Public status | Laboratório fictício; implantação privada em homologação / Synthetic lab; private deployment under acceptance | Pré-lançamento; demonstrações fictícias e consultas comerciais abertas / Pre-launch; illustrative demos and business inquiries |
-| Apresentação / Website | [Conhecer Nexus / Explore](https://kgasil.github.io/nexus/) | [Conhecer Vinculum / Explore](https://kgasil.github.io/vinculum/) |
-| Demonstração / Demo | [Nexus Lab](https://kgasil.github.io/nexus/#demo) | [Vinculum demo](https://kgasil.github.io/vinculum/#demo) |
-| Documentação / Overview | [README](nexus/README.md) | [README e roadmap](vinculum/README.md) |
+| | **Nexus** | **Vinculum** | **Iris** |
+| :--- | :--- | :--- | :--- |
+| Identidade / Identity | <img src="nexus/assets/synergy.svg" width="110" alt="Nexus — Sinergia"> | <img src="vinculum/assets/vinculum.svg" width="110" alt="Vinculum"> | <img src="iris/assets/iris.svg" width="110" alt="Iris"> |
+| Assinatura / Tagline | Integration & Transformation | Connection & Automation | Human-Centered AI Assistance |
+| Aplicação / Application | Propostas técnicas, solicitações, revisões e rastreabilidade / Technical proposals, requests, reviews and traceability | Atendimento, vendas, serviços e agendamentos pelo WhatsApp / WhatsApp customer service, sales, services and appointments | Assistência conversacional contextual / Contextual conversational assistance |
+| Estado público / Public status | Laboratório fictício; implantação privada em homologação / Synthetic lab; private deployment under acceptance | Pré-lançamento; demonstrações fictícias e consultas comerciais abertas / Pre-launch; illustrative demos and business inquiries | Concepção / Concept stage |
+| Apresentação / Website | [Conhecer Nexus / Explore](https://kgasil.github.io/nexus/) | [Conhecer Vinculum / Explore](https://kgasil.github.io/vinculum/) | [Conhecer Iris / Explore](https://kgasil.github.io/iris/) |
+| Demonstração / Demo | [Nexus Lab](https://kgasil.github.io/nexus/#demo) | [Vinculum demo](https://kgasil.github.io/vinculum/#demo) | Prévia conceitual / Concept preview |
+| Documentação / Overview | [README](nexus/README.md) | [README e roadmap](vinculum/README.md) | [README](iris/README.md) |
 
 **Nexus:** desenvolvido para o contexto de propostas técnicas da Bosch Home Comfort, conforme relato do idealizador; não implica aprovação formal, contratação ou resultados medidos. O laboratório público simula demandas, atividades, revisões, indicadores e exportação TXT/CSV. / Developed for the Bosch Home Comfort technical proposal context, as reported by the creator; no formal endorsement, engagement or measured outcomes are claimed.
 
 **Vinculum:** automação multissetorial configurável, com módulos planejados de comércio, serviços, agenda, finanças, suporte, indicadores e Enterprise. **Vinculum Connect** acrescenta uma base demonstrativa privada, personalizável por organização: recepção no WhatsApp, FAQs, formulários, agenda, atendimento imediato, fila SDR, qualificação, closer, carta-proposta, acompanhamento, onboarding e suporte. Os fluxos são simulados e não equivalem à implantação operacional. / Configurable multi-industry automation with planned commerce, services, scheduling, finance, support, insights and enterprise modules. **Vinculum Connect** adds a private, customizable demonstration of WhatsApp reception, FAQs, forms, scheduling, immediate contact, SDR qualification, closing, proposal generation, follow-up, onboarding and support. Live deployment requires acceptance.
+
+**Iris:** assistência de IA focada exclusivamente em compreender a tela autorizada e conversar em tempo real, com acessibilidade desde a concepção. / AI assistance focused exclusively on understanding the authorized screen and conversing in real time, with accessibility by design. Projeto em concepção; sem aplicativo operacional. / Concept stage; no operational app.
 
 Solicite uma demonstração personalizada pelo [contato empresarial](https://kgasil.github.io/#contato). Nenhuma relação comercial ativa é presumida; marcas, referências e resultados de clientes só serão divulgados mediante autorização. / Request a personalized demonstration through [business inquiries](https://kgasil.github.io/#contato). Active commercial relationships are not assumed; customer references require authorization.
 
@@ -85,10 +87,10 @@ Genesis: acervo planejado de 115 PDFs, 100 disciplinas, 5.280 páginas e 6.000 h
 
 ## Repositório / Repository
 
-Este repositório hospeda o site institucional e as apresentações públicas do Nexus e Vinculum. / This repository hosts the institutional site and public Nexus and Vinculum presentations.
+Este repositório hospeda o site institucional e as apresentações públicas do Nexus, Vinculum e Iris. / This repository hosts the institutional site and public Nexus, Vinculum and Iris presentations.
 
 - `index.html`: portal institucional / institutional portal.
-- `nexus/`, `vinculum/`: apresentações independentes / independent presentations.
+- `nexus/`, `vinculum/`, `iris/`: apresentações independentes / independent presentations.
 - `assets/business-sites.css`: padrão visual compartilhado / shared visual design.
 - `docs/`, `validation/`: registros de governança e evidências / governance and evidence.
 
