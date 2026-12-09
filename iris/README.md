@@ -39,3 +39,10 @@ Lavanda fria #C5C3EF, lavanda luminosa #E0DFFF, off-white #F8F6F0, fundo grafite
 ## Estado
 
 Concepção inicial. Site, identidade institucional e protótipo HTML privado v02; não há aplicativo operacional, integração ativa, cobrança ou promessa de disponibilidade. Roadmap técnico será definido posteriormente. Nenhuma licença de código do aplicativo foi definida.
+
+
+## Acesso e apresentação pública / Access and public presentation
+
+Iris é uma solução empresarial de acesso privado. O site apresenta somente o conceito e uma mini demonstração simulada; o aplicativo, instaladores e protótipo completo não serão disponibilizados para download público. Interessados deverão consultar a K&G Vision. Nenhum preço, disponibilidade ou condição comercial definitiva foi estabelecido.
+
+Iris is a private-access business solution. The public website presents only the concept and a small simulated demo. The application, installers and full prototype are not for public download. Interested parties should contact K&G Vision. Pricing, availability and commercial terms have not been established.
