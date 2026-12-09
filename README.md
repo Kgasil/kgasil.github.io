@@ -33,15 +33,17 @@ K&G Vision is an independent technology initiative focused on process engineerin
 
 Criações independentes da marca, fora dos cinco pilares do GRAAL. / Independent creations by the brand, outside the five GRAAL pillars.
 
-| | **Nexus** | **Vinculum** | **Iris** |
-| :--- | :--- | :--- | :--- |
-| Identidade / Identity | <img src="nexus/assets/synergy.svg" width="110" alt="Nexus — Sinergia"> | <img src="vinculum/assets/vinculum.svg" width="110" alt="Vinculum"> | <img src="iris/assets/iris.svg" width="110" alt="Iris"> |
-| Assinatura / Tagline | Integration & Transformation | Connection & Automation | Human-Centered AI Assistance |
-| Aplicação / Application | Propostas técnicas, solicitações, revisões e rastreabilidade / Technical proposals, requests, reviews and traceability | Atendimento, vendas, serviços e agendamentos pelo WhatsApp / WhatsApp customer service, sales, services and appointments | Assistência conversacional contextual / Contextual conversational assistance |
-| Estado público / Public status | Laboratório fictício; implantação privada em homologação / Synthetic lab; private deployment under acceptance | Pré-lançamento; demonstrações fictícias e consultas comerciais abertas / Pre-launch; illustrative demos and business inquiries | Concepção / Concept stage |
-| Apresentação / Website | [Conhecer Nexus / Explore](https://kgasil.github.io/nexus/) | [Conhecer Vinculum / Explore](https://kgasil.github.io/vinculum/) | [Conhecer Iris / Explore](https://kgasil.github.io/iris/) |
-| Demonstração / Demo | [Nexus Lab](https://kgasil.github.io/nexus/#demo) | [Vinculum demo](https://kgasil.github.io/vinculum/#demo) | Prévia conceitual / Concept preview |
-| Documentação / Overview | [README](nexus/README.md) | [README e roadmap](vinculum/README.md) | [README](iris/README.md) |
+| | **Nexus** | **Vinculum** |
+| :--- | :--- | :--- |
+| Identidade / Identity | <img src="nexus/assets/synergy.svg" width="110" alt="Nexus — Sinergia"> | <img src="vinculum/assets/vinculum.svg" width="110" alt="Vinculum"> |
+| Assinatura / Tagline | Integration & Transformation | Connection & Automation |
+| Aplicação / Application | Propostas técnicas, solicitações, revisões e rastreabilidade / Technical proposals, requests, reviews and traceability | Atendimento, vendas, serviços e agendamentos pelo WhatsApp / WhatsApp customer service, sales, services and appointments |
+| Estado público / Public status | Laboratório fictício; implantação privada em homologação / Synthetic lab; private deployment under acceptance | Pré-lançamento; demonstrações fictícias e consultas comerciais abertas / Pre-launch; illustrative demos and business inquiries |
+| Apresentação / Website | [Conhecer Nexus / Explore](https://kgasil.github.io/nexus/) | [Conhecer Vinculum / Explore](https://kgasil.github.io/vinculum/) |
+| Demonstração / Demo | [Nexus Lab](https://kgasil.github.io/nexus/#demo) | [Vinculum demo](https://kgasil.github.io/vinculum/#demo) |
+| Documentação / Overview | [README](nexus/README.md) | [README e roadmap](vinculum/README.md) |
+
+<table width="100%"><tr><td align="center" width="26%"><a href="https://kgasil.github.io/iris/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/iris/assets/iris.svg" width="110" alt="Iris"></a></td><td><h3>Iris — Human-Centered AI Assistance</h3><p><em>See together. Think together.</em></p><p>Assistência conversacional contextual em tempo real, com percepção da tela autorizada, voz e acessibilidade. / Real-time contextual conversational assistance with authorized screen perception, voice and accessibility.</p><p><strong>Estado / Status:</strong> Concepção / Concept stage. Sem aplicativo operacional / No operational app.</p><p><a href="https://kgasil.github.io/iris/">Site / Website</a> · <a href="https://github.com/Kgasil/kgasil.github.io/tree/main/iris">README</a></p></td></tr></table>
 
 **Nexus:** desenvolvido para o contexto de propostas técnicas da Bosch Home Comfort, conforme relato do idealizador; não implica aprovação formal, contratação ou resultados medidos. O laboratório público simula demandas, atividades, revisões, indicadores e exportação TXT/CSV. / Developed for the Bosch Home Comfort technical proposal context, as reported by the creator; no formal endorsement, engagement or measured outcomes are claimed.
 
