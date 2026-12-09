@@ -72,3 +72,8 @@ Potential applications include industrial maintenance, technical services, comme
 **Kaio Gabriel da Silva** · [LinkedIn](https://www.linkedin.com/in/kaio-gabriel-da-silva) · [K&G Vision](https://kgasil.github.io/) · [Portfólio / Portfolio](https://kgasil.github.io/portfolio/)
 
 O código operacional, informações empresariais e documentação interna permanecem privados. A apresentação pública não concede licença sobre software proprietário nem implica oferta comercial vinculante. / Operational code, business information and internal documentation remain private. The public presentation grants no proprietary software license and is not a binding commercial offer.
+
+
+## Outras soluções / Other solutions
+
+[Iris — Human-Centered AI Assistance](https://kgasil.github.io/iris/) · Assistência conversacional contextual em tempo real, em concepção. / Real-time contextual conversational assistance, concept stage. Projeto independente; não é um módulo deste produto. / Independent project, not a module of this product.
