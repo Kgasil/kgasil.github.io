@@ -166,3 +166,8 @@ A trilha privada avançou além do M07: há candidatos dos Marcos 09–12 e refi
 A referência visual é o protótipo comercial aprovado, mantido privado. Executar o macro integrado antes dos refinamentos, finalizar auditoria e pendências da Fase II antes de promover código. Preservar backups, preços e regras comerciais aprovadas, sem publicar valores internos. Meta e Pix real, GPS real, cobrança e produção continuam bloqueados até autorização e homologação.
 
 **English:** Private candidates and Phase II refinements are recorded; consolidated acceptance remains unconfirmed. Phase III integrates Engine, Experience, Control and Tracking with a mobile-first interface. No live deployment, messaging, payment or billing is authorized.
+
+
+## Outras soluções / Other solutions
+
+[Iris — Human-Centered AI Assistance](https://kgasil.github.io/iris/) · Assistência conversacional contextual em tempo real, em concepção. / Real-time contextual conversational assistance, concept stage. Projeto independente; não é um módulo deste produto. / Independent project, not a module of this product.
