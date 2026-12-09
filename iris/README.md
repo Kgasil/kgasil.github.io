@@ -43,6 +43,13 @@ Concepção inicial. Site, identidade institucional e protótipo HTML privado v0
 
 ## Acesso e apresentação pública / Access and public presentation
 
-Iris é uma solução empresarial de acesso privado. O site apresenta somente o conceito e uma mini demonstração simulada; o aplicativo, instaladores e protótipo completo não serão disponibilizados para download público. Interessados deverão consultar a K&G Vision. Nenhum preço, disponibilidade ou condição comercial definitiva foi estabelecido.
+Iris é uma solução empresarial de acesso privado. O site apresenta o conceito empresarial, a história de origem, aplicações por área, a jornada de assistência, benefícios pretendidos, princípios de confiança, FAQ e um Mini Lab com quatro cenários simulados; o aplicativo, instaladores e protótipo completo não serão disponibilizados para download público. Interessados deverão consultar a K&G Vision. Nenhum preço, disponibilidade ou condição comercial definitiva foi estabelecido.
 
-Iris is a private-access business solution. The public website presents only the concept and a small simulated demo. The application, installers and full prototype are not for public download. Interested parties should contact K&G Vision. Pricing, availability and commercial terms have not been established.
+Iris is a private-access business solution. The public website presents the business concept, origin story, business applications, assistance journey, intended benefits, trust principles, FAQ and a Mini Lab with four simulated scenarios. The application, installers and full prototype are not for public download. Interested parties should contact K&G Vision. Pricing, availability and commercial terms have not been established.
+
+
+## Mini Lab público / Public Mini Lab
+
+Cenários fictícios: administrativo (priorização de solicitações), financeiro (variação orçamentária), tecnologia (erro de índice em Python) e aprendizado (taxa de conclusão). Cada cenário utiliza conteúdo sintético, perguntas e respostas pré-definidas, alternância de idioma e modo de conversa simulado. Nenhum acesso à tela, microfone, API, transmissão de dados ou execução de código. Os benefícios empresariais são objetivos sujeitos a validação, não resultados medidos.
+
+Synthetic scenarios: administration, finance, technology and learning. Predefined questions and answers, language switching and simulated conversation modes. No real screen or microphone access, API calls, data transmission or code execution. Business benefits are validation goals, not measured outcomes.
