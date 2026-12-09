@@ -30,7 +30,7 @@ Priorizar precisão contextual, latência baixa, estabilidade, interrupção de 
 
 ## Identidade
 
-Lavanda #B8A4DF, off-white #F8F6F0, fundo escuro #201C2B e painéis #30293E. O círculo central permanece branco nos dois temas.
+Lavanda fria #C5C3EF, lavanda luminosa #E0DFFF, off-white #F8F6F0, fundo grafite azulado #252637 e painéis #35364C. A identidade privilegia lavanda de subtom azul, sem rosa ou dourado, para distinguir Iris de Lilium e Genesis. O círculo central permanece branco nos dois temas.
 
 ## Estado
 
