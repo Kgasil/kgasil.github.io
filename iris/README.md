@@ -1,0 +1,37 @@
+# Iris — K&G Vision
+
+![Iris](assets/iris.svg)
+
+**Human-Centered AI Assistance | See together. Think together.**
+
+[Site institucional](https://kgasil.github.io/iris/)
+
+## Missão
+
+Fazer uma única coisa excepcionalmente bem: assistência conversacional contextual em tempo real, compreendendo a tela autorizada e respondendo naturalmente por voz ou texto.
+
+Iris é uma solução empresarial e pessoal independente do Aeris, Nexus e Vinculum. Destina-se a pessoas com e sem deficiência, profissionais e equipes. Jogos, programação, trabalho e estudos são contextos da mesma assistência, não módulos separados.
+
+## Escopo previsto
+
+- Captura autorizada de tela ou janela e contexto visual atualizado.
+- Conversa contínua com interrupção natural e modo push-to-talk configurável.
+- Respostas por voz e texto, legendas, teclado e opções de acessibilidade.
+- Arquitetura multiprovedor: APIs pagas, franquias gratuitas e modelos locais compatíveis. Integrações especializadas de programação, inclusive Codex, dependem de interfaces oficialmente suportadas e validação.
+- Privacidade por padrão, pausa imediata, indicação de captura, limites de consumo e autorização explícita de gastos.
+
+## Fora do escopo inicial
+
+Automação de processos, controle autônomo do computador, execução de tarefas sem autorização, gestão empresarial, módulos verticais, injeção em jogos, gravação oculta e substituição de tecnologias assistivas essenciais.
+
+## Critérios de qualidade
+
+Priorizar precisão contextual, latência baixa, estabilidade, interrupção de fala, uso reduzido de recursos, acessibilidade e controle do usuário. Validar com pessoas com diferentes necessidades antes de fazer alegações de acessibilidade ou desempenho. Recursos e custos dependem de testes e dos provedores.
+
+## Identidade
+
+Lavanda #B8A4DF, off-white #F8F6F0, fundo escuro #201C2B e painéis #30293E. O círculo central permanece branco nos dois temas.
+
+## Estado
+
+Concepção inicial. Site e identidade institucional; não há aplicativo operacional, integração ativa, cobrança ou promessa de disponibilidade. Roadmap técnico será definido posteriormente. Nenhuma licença de código do aplicativo foi definida.
