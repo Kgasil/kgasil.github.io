@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#111718">
+  <meta name="description" content="Experimente uma venda, um agendamento ou uma entrega fictícia no Vinculum.">
+  <title>Demonstração interativa | Vinculum</title>
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/vinculum.css">
+  <script defer src="assets/demo.js"></script>
+</head>
+<body>
+  <a class="skip" href="#conteudo">Pular para a demonstração</a>
+  <header class="top">
+    <div class="wrap masthead">
+      <a class="brand" href="./"><img class="brand-mark" src="assets/vinculum.svg" alt="" width="50" height="42">VINCULUM</a>
+      <a class="enter" href="./#planos">Voltar às assinaturas <span aria-hidden="true">↗</span></a>
+    </div>
+  </header>
+  <main class="wrap public-demo" id="conteudo">
+    <p class="kicker"><span aria-hidden="true"></span>Demonstração com dados fictícios</p>
+    <h1 id="demo-title">Experimente o Vinculum</h1>
+    <p id="demo-intro" class="intro">Escolha um cenário de demonstração.</p>
+    <nav class="plan-index demo-index" aria-label="Cenários da demonstração">
+      <a href="?segment=food">Restaurante</a><a href="?segment=retail">Comércio</a>
+      <a href="?segment=workshop">Oficina</a><a href="?segment=maintenance">Manutenção</a>
+      <a href="?segment=beauty">Beleza</a>
+    </nav>
+    <div class="demo-split">
+      <section class="demo-card" aria-labelledby="demo-action-title">
+        <h2 id="demo-action-title">Faça o próximo passo</h2>
+        <ol class="demo-log" id="demo-log" role="log" aria-label="Histórico da demonstração"></ol>
+        <div class="demo-actions" id="demo-actions"></div>
+      </section>
+      <section class="demo-card demo-result" aria-labelledby="demo-result-title">
+        <h2 id="demo-result-title">No painel da empresa</h2>
+        <div id="demo-result" role="status">O registro aparece aqui ao avançar.</div>
+        <button type="button" class="button button-outline" id="demo-reset">Recomeçar</button>
+        <p class="demo-note">Este ensaio fica no navegador. Nenhuma mensagem, cobrança ou entrega real é realizada.</p>
+      </section>
+    </div>
+    <noscript>Ative o JavaScript para experimentar. As informações do Vinculum estão na página de apresentação.</noscript>
+  </main>
+</body>
+</html>
