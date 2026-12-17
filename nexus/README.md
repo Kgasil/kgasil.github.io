@@ -1,5 +1,13 @@
 <p align="center"><a href="https://kgasil.github.io/nexus/"><img src="assets/readme-cover.svg" alt="Nexus — Integration &amp; Transformation" width="900"></a></p>
 
+## Estado atual / Current status
+
+Desenvolvimento concluído segundo o idealizador; implantação privada em andamento. Nos testes informados, o tempo médio de elaboração de proposta caiu de 10 para 5 minutos (50% de redução; capacidade horária teórica de 6 para 12 propostas). O resultado não comprova aceite corporativo nem impacto de produção auditado. As demonstrações públicas seguem fictícias e não expõem código ou dados operacionais.
+
+Development complete according to the creator; private rollout underway. Creator-reported tests showed a reduction from 10 to 5 minutes per proposal (50%). Existing security and acceptance requirements remain in force.
+
+---
+
 # Nexus — Integration & Transformation
 
 **Integração e transformação | Engineering for operational excellence**
