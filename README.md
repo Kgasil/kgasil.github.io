@@ -1,5 +1,13 @@
 <p align="center"><a href="https://kgasil.github.io/"><img src="assets/brand-banner.svg" alt="K&amp;G Vision — Intelligence Without Boundaries. Engineered for Trust." width="900"></a></p>
 
+## Atualização institucional / Institutional update
+
+Nexus, Vinculum e Iris: desenvolvimento concluído segundo o idealizador, com implantação em andamento. Resultados de testes: Nexus, 10 → 5 min por proposta (50% de redução); Vinculum, referências manuais de 10 min (restaurantes) e 30 min (manutenção), com respostas automatizadas e revisão humana de exceções; Iris, referência de 5 min de pesquisa manual substituída por assistência contextual em tempo real. Não há alegação de impacto comercial auditado ou latência pós-automação medida. Demonstrações públicas permanecem sintéticas e os gates de segurança e integração continuam aplicáveis.
+
+Development complete according to the creator; rollout underway. Test-based results, not independently audited production outcomes. See [Business Solutions](https://kgasil.github.io/#criacoes) and [Professional portfolio](https://kgasil.github.io/portfolio/).
+
+---
+
 # K&G Vision
 
 **Intelligence Without Boundaries. Engineered for Trust.**
