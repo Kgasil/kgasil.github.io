@@ -1,5 +1,13 @@
 <p align="center"><a href="https://kgasil.github.io/vinculum/"><img src="assets/readme-cover.svg" alt="Vinculum — Connection &amp; Automation" width="900"></a></p>
 
+## Estado atual / Current status
+
+Desenvolvimento concluído segundo o idealizador; implantação em andamento. Nos cenários de teste, a referência de resposta manual era de 10 minutos em restaurantes e 30 minutos em manutenção. Respostas automatizadas com IA e encaminhamento de exceções para revisão humana. Não foi informada latência média pós-automação; integrações externas e ativação comercial continuam sujeitas aos gates aplicáveis.
+
+Development complete according to the creator; rollout underway. Automated replies and human review of exceptions; manual response baselines of 10 min (restaurants) and 30 min (maintenance) in reported test scenarios. No audited commercial results or exact latency claim.
+
+---
+
 # Vinculum — Connection & Automation
 
 **Conectando empresas, pessoas e processos. | Connecting businesses, people and processes.**
