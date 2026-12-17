@@ -1,5 +1,13 @@
 # Iris — K&G Vision
 
+## Estado atual / Current status
+
+Desenvolvimento concluído segundo o idealizador; implantação privada em andamento. Assistência contextual em tempo real, com voz, compartilhamento autorizado de tela e acessibilidade. A referência de pesquisa manual nos testes foi de 5 minutos. A latência depende do provedor, e a chamada real, distribuição e requisitos de segurança permanecem sujeitos à validação aplicável.
+
+Development complete according to the creator; private rollout underway. Real-time contextual assistance targets a 5-minute manual search baseline in reported tests. Existing privacy, distribution and verification requirements remain applicable.
+
+---
+
 ![Iris](assets/iris.svg)
 
 **Human-Centered AI Assistance | See together. Think together.**
