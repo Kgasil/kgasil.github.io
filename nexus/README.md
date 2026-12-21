@@ -2,9 +2,9 @@
 
 ## Estado atual / Current status
 
-Desenvolvimento concluído segundo o idealizador; implantação privada em andamento. Nos testes informados, o tempo médio de elaboração de proposta caiu de 10 para 5 minutos (50% de redução; capacidade horária teórica de 6 para 12 propostas). O resultado não comprova aceite corporativo nem impacto de produção auditado. As demonstrações públicas seguem fictícias e não expõem código ou dados operacionais.
+Fase final de homologação privada e preparação para lançamento controlado, conforme relato do idealizador. Nos testes informados, o tempo médio de elaboração de proposta caiu de 10 para 5 minutos (50% de redução; capacidade horária teórica de 6 para 12 propostas). O resultado não comprova aceite corporativo nem impacto de produção auditado. As demonstrações públicas seguem fictícias e não expõem código ou dados operacionais.
 
-Development complete according to the creator; private rollout underway. Creator-reported tests showed a reduction from 10 to 5 minutes per proposal (50%). Existing security and acceptance requirements remain in force.
+Final private validation and controlled release preparation, as reported by the creator. Creator-reported tests showed a reduction from 10 to 5 minutes per proposal (50%). Existing security and acceptance requirements remain in force.
 
 ---
 
@@ -15,6 +15,57 @@ Development complete according to the creator; private rollout underway. Creator
 *by K&G Vision · Independent creation*
 
 [Site oficial / Website](https://kgasil.github.io/nexus/) · [Nexus Lab / Interactive demo](https://kgasil.github.io/nexus/#demo) · [Portfólio / Portfolio](https://kgasil.github.io/portfolio/) · [English](#english)
+
+## Nexus — Da necessidade operacional à solução empresarial | 21/12/2026
+
+**Fase final de homologação privada e preparação para lançamento controlado. Consultas comerciais abertas.**
+
+O Nexus nasceu de um desafio concreto de engenharia de serviços: transformar informações dispersas, consultas técnicas e atividades repetitivas em um fluxo estruturado, pesquisável e rastreável. Idealizado por Kaio Gabriel da Silva, o projeto evoluiu de uma ferramenta de orçamentação HVAC para uma arquitetura de conhecimento técnico e atendimento empresarial.
+
+### A trajetória
+
+| Etapa | Evolução |
+| --- | --- |
+| 01 — Diagnóstico | Mapeamento do processo de propostas, fontes, gargalos, regras e exceções. |
+| 02 — Automação | Estruturação de escopos, composição de custos, solicitações, SLA, revisão e aprovação. |
+| 03 — Engenharia de dados | Organização de documentação técnica, normalização de códigos, vínculos entre equipamentos e peças, proveniência e tratamento de divergências. |
+| 04 — Especialização | Separação entre Nexus Interno, voltado à consulta técnica e governança do acervo, e Nexus Cliente, concebido para consulta e atendimento externo com acesso controlado. |
+| 05 — Qualidade e entrega | Evolução por revisões, testes de regressão, permissões, rastreabilidade, backups reversíveis e preparação para homologação desktop/mobile e implantação autorizada. |
+
+### Resultado observado em teste
+
+| Antes | Depois | Ganho |
+| --- | --- | --- |
+| 10 min por proposta técnica | 5 min por proposta técnica | **50% de redução no tempo; capacidade teórica de 6 para 12 propostas/hora** |
+
+Indicador informado pelo idealizador em testes do fluxo de orçamentação; não é uma medição auditada de produção nem uma garantia de resultado em outra empresa. Os portais técnico e cliente têm critérios de aceite próprios.
+
+### O que podemos construir para a sua operação
+
+- Portais privados de consulta de peças, equipamentos, catálogos e documentação autorizada.
+- Orçamentação técnica, gestão de demandas, aprovações e acompanhamento de SLA.
+- Estruturação de acervos, pesquisa por códigos e modelos, rastreabilidade e controle de qualidade.
+- Portais de clientes, automação de processos e integração com sistemas existentes, conforme diagnóstico e autorização.
+
+**Não oferecemos uma cópia do sistema de terceiros.** Cada solução é definida a partir dos processos, requisitos, fontes autorizadas e políticas de segurança da empresa interessada.
+
+### Convite às empresas
+
+Sua equipe ainda depende de planilhas dispersas, buscas manuais em PDFs, retrabalho ou fluxos de aprovação fragmentados? A K&G Vision está aberta a conversar com empresas de manutenção, HVAC, indústria, assistência técnica, distribuição e operações que queiram transformar esses gargalos em sistemas próprios.
+
+O trabalho pode começar com um diagnóstico de processo, seguido por uma proposta de escopo, protótipo com dados fictícios, desenvolvimento sob medida, testes, implantação autorizada e suporte conforme acordo. Sem promessa de economia antes da avaliação.
+
+**[Converse com Kaio Gabriel da Silva](https://www.linkedin.com/in/kaio-gabriel-da-silva) · [Conheça o Nexus](https://kgasil.github.io/nexus/#trajetoria) · [Demonstração pública](https://kgasil.github.io/nexus/#demo)**
+
+K&G Vision é uma iniciativa independente. Contratação e eventual implantação dependem de formalização, permissões e aceite aplicáveis. A apresentação é comercial e demonstrativa: nenhum acervo, código operacional, dado de cliente ou material de terceiros é disponibilizado.
+
+### English — From operational pain point to tailored business solution
+
+Nexus began as an HVAC technical quotation workflow and evolved through process mapping, automation, technical knowledge engineering, and the separation of internal and customer-facing portal designs. The project is in the final private validation and controlled release preparation stage. Creator-reported quotation tests showed a reduction from 10 to 5 minutes (50%); these are not audited production results.
+
+K&G Vision welcomes business inquiries from industrial service, maintenance, HVAC, distribution and operations teams seeking tailored technical portals, document search, quoting, workflow automation and traceable information management. Each engagement starts with discovery and a separately agreed scope, using authorized data and subject to security checks and acceptance. [Discuss your project](https://www.linkedin.com/in/kaio-gabriel-da-silva) · [Explore Nexus](https://kgasil.github.io/nexus/#trajetoria).
+
+---
 
 ## Português
 
