@@ -53,6 +53,8 @@ Criações independentes da marca, fora dos cinco pilares do GRAAL. / Independen
 
 <table width="100%"><tr><td align="center" width="26%"><a href="https://kgasil.github.io/iris/"><img src="https://raw.githubusercontent.com/Kgasil/kgasil.github.io/main/iris/assets/iris.svg" width="110" alt="Iris"></a></td><td><h3>Iris — Human-Centered AI Assistance</h3><p><em>See together. Think together.</em></p><p>Uma solução empresarial simples de assistência por IA que acompanha você, ajuda no desenvolvimento pessoal e profissional, esclarece dúvidas e apoia tarefas cotidianas, com voz e percepção da tela autorizada. Acessibilidade desde a concepção. / A simple business AI assistance solution that stays with you, supports personal and professional growth, answers questions and helps with everyday tasks, using voice and authorized screen context. Accessibility by design.</p><p><strong>Estado / Status:</strong> Concepção / Concept stage. Sem aplicativo operacional / No operational app.</p><p><a href="https://kgasil.github.io/iris/">Site / Website</a> · <a href="https://github.com/Kgasil/kgasil.github.io/tree/main/iris">README</a></p></td></tr></table>
 
+<table width="100%"><tr><td align="center" width="26%"><a href="https://kgasil.github.io/eden/"><img src="eden/assets/eden.svg" width="110" alt="Project Eden"></a></td><td><h3>Project Eden — Games &amp; Interactive Experiences</h3><p><em>Pequenas ideias. Novos mundos. / Small ideas. New worlds.</em></p><p>Iniciativa criativa de jogos e experiências interativas, com aprendizado aplicado, experimentação e criatividade. / Creative initiative for games and interactive experiences, focused on applied learning, experimentation and creativity.</p><p><strong>Estado / Status:</strong> Em desenvolvimento privado / In private development. Títulos e detalhes reservados; sem jogo disponível / Titles and details private; no game available.</p><p><a href="https://kgasil.github.io/eden/">Site / Website</a> · <a href="eden/README.md">README</a></p></td></tr></table>
+
 **Nexus:** desenvolvido para o contexto de propostas técnicas da Bosch Home Comfort, conforme relato do idealizador; não implica aprovação formal, contratação ou resultados medidos. O laboratório público simula demandas, atividades, revisões, indicadores e exportação TXT/CSV. / Developed for the Bosch Home Comfort technical proposal context, as reported by the creator; no formal endorsement, engagement or measured outcomes are claimed.
 
 **Vinculum:** automação multissetorial configurável, com módulos planejados de comércio, serviços, agenda, finanças, suporte, indicadores e Enterprise. **Vinculum Connect** acrescenta uma base demonstrativa privada, personalizável por organização: recepção no WhatsApp, FAQs, formulários, agenda, atendimento imediato, fila SDR, qualificação, closer, carta-proposta, acompanhamento, onboarding e suporte. Os fluxos são simulados e não equivalem à implantação operacional. / Configurable multi-industry automation with planned commerce, services, scheduling, finance, support, insights and enterprise modules. **Vinculum Connect** adds a private, customizable demonstration of WhatsApp reception, FAQs, forms, scheduling, immediate contact, SDR qualification, closing, proposal generation, follow-up, onboarding and support. Live deployment requires acceptance.
@@ -70,14 +72,6 @@ Ambas as demonstrações são ilustrativas; o código operacional e os dados emp
 **Vinculum:** Vinculum conecta atendimento, comércio, serviços, agenda, finanças e logística em uma plataforma multissetorial. O desenvolvimento avança para integrar motor, experiência, controle e rastreamento, com painel responsivo e acompanhamento de consumo e faturas previsto. WhatsApp, Pix e entregas reais dependem de homologação. / Vinculum connects customer service, commerce, services, scheduling, finance and logistics in one multi-industry platform. Development is moving toward an integrated engine, experience, control and tracking, with a responsive dashboard and planned usage and invoice monitoring. Live WhatsApp, Pix and delivery depend on acceptance.
 
 A homologação consolidada e o uso em produção não são presumidos. / Consolidated acceptance and production use are not assumed.
-
-## Project Eden — Creative initiative / Iniciativa criativa
-
-Project Eden é uma iniciativa independente de criação de jogos e experiências interativas, voltada à aplicação de aprendizados, experimentação e criatividade. **Status: em desenvolvimento.** Títulos e detalhes permanecem reservados.
-
-Project Eden is an independent game and interactive experience initiative focused on applied learning, experimentation and creativity. **Status: in development.** Titles and details remain private.
-
-[Site / Website](https://kgasil.github.io/eden/)
 
 ## Disponibilidade e segurança / Availability and security
 
@@ -105,10 +99,10 @@ Genesis: acervo planejado de 115 PDFs, 100 disciplinas, 5.280 páginas e 6.000 h
 
 ## Repositório / Repository
 
-Este repositório hospeda o site institucional e as apresentações públicas do Nexus, Vinculum e Iris. / This repository hosts the institutional site and public Nexus, Vinculum and Iris presentations.
+Este repositório hospeda o site institucional e as apresentações públicas do Nexus, Vinculum, Iris e Project Eden. / This repository hosts the institutional site and public Nexus, Vinculum, Iris and Project Eden presentations.
 
 - `index.html`: portal institucional / institutional portal.
-- `nexus/`, `vinculum/`, `iris/`: apresentações independentes / independent presentations.
+- `nexus/`, `vinculum/`, `iris/`, `eden/`: apresentações independentes / independent presentations.
 - `assets/business-sites.css`: padrão visual compartilhado / shared visual design.
 - `docs/`, `validation/`: registros de governança e evidências / governance and evidence.
 
