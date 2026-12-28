@@ -71,6 +71,14 @@ Ambas as demonstrações são ilustrativas; o código operacional e os dados emp
 
 A homologação consolidada e o uso em produção não são presumidos. / Consolidated acceptance and production use are not assumed.
 
+## Project Eden — Creative initiative / Iniciativa criativa
+
+Project Eden é uma iniciativa independente de criação de jogos e experiências interativas, voltada à aplicação de aprendizados, experimentação e criatividade. **Status: em desenvolvimento.** Títulos e detalhes permanecem reservados.
+
+Project Eden is an independent game and interactive experience initiative focused on applied learning, experimentation and creativity. **Status: in development.** Titles and details remain private.
+
+[Site / Website](https://kgasil.github.io/eden/)
+
 ## Disponibilidade e segurança / Availability and security
 
 | Projeto / Project | Canal público / Public channel |
