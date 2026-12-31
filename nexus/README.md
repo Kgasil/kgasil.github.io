@@ -1,5 +1,13 @@
 <p align="center"><a href="https://kgasil.github.io/nexus/"><img src="assets/readme-cover.svg" alt="Nexus — Integration &amp; Transformation" width="900"></a></p>
 
+## Atualização CORE100 — 31/12/2026
+
+O CORE100 consolidou a distribuição privada do Nexus em duas edições: Bosch Edition e K&G Vision Edition. O conjunto documentado preserva Nexus Interno, Nexus Cliente, Nexus Core e Nexus Engine, com 1.456 equipamentos em 42 famílias, catálogo de peças e vínculos, pesquisa, vistas expandidas, carrinho/cotação, favoritos, Minha Frota, solicitações, manutenção, notificações e Central de Serviços.
+
+**Evidências registradas:** 1.218/1.218 verificações do CORE100; 1.440/1.440 hashes conferidos em cada edição; smoke tests HTTP locais para login e rotas de serviços. Esses resultados não substituem validação visual e funcional completa em Windows, homologação corporativa, integração Entra ID, sistemas de estoque/preços, WhatsApp, telefonia ou Zendesk.
+
+A demonstração pública permanece sintética e separada dos portais operacionais. O código operacional, catálogos e pacotes integrais não são publicados nesta página. A documentação privada e os hashes de distribuição estão no [repositório privado Nexus](https://github.com/Kgasil/kgvision-nexus).
+
 ## Estado atual / Current status
 
 Fase final de homologação privada e preparação para lançamento controlado, conforme relato do idealizador. Nos testes informados, o tempo médio de elaboração de proposta caiu de 10 para 5 minutos (50% de redução; capacidade horária teórica de 6 para 12 propostas). O resultado não comprova aceite corporativo nem impacto de produção auditado. As demonstrações públicas seguem fictícias e não expõem código ou dados operacionais.
