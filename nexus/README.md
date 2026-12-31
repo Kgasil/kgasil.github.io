@@ -144,3 +144,22 @@ O código operacional, informações empresariais e documentação interna perma
 ## Outras soluções / Other solutions
 
 [Iris — Human-Centered AI Assistance](https://kgasil.github.io/iris/) · Assistência conversacional contextual em tempo real, em concepção. / Real-time contextual conversational assistance, concept stage. Projeto independente; não é um módulo deste produto. / Independent project, not a module of this product.
+
+## Aplicações potenciais por setor
+
+A arquitetura de consulta técnica e gestão de peças pode ser adaptada, mediante diagnóstico e dados autorizados, para:
+
+- HVAC, refrigeração comercial/industrial e climatização;
+- automóveis, caminhões, ônibus, implementos e aftermarket;
+- máquinas agrícolas, construção, empilhadeiras e equipamentos de movimentação;
+- máquinas industriais, automação, motores, bombas, válvulas e redutores;
+- elevadores e transporte vertical;
+- equipamentos médicos e laboratoriais, sujeitos a requisitos regulatórios e de rastreabilidade;
+- aeroespacial e defesa, somente sob controles de segurança, exportação e autorização adequados;
+- distribuidores multimarcas, redes de concessionárias, oficinas e assistência técnica.
+
+A melhor oportunidade inicial tende a ser fabricante, distribuidor ou rede de assistência com catálogo amplo, muitas variantes, documentação fragmentada, alto volume de consultas e processo de pós-venda estruturado. Empresas com catálogo pequeno ou sem dados/documentação autorizados podem não justificar um portal dedicado.
+
+## Modelo de entrega comercial
+
+A K&G Vision pode propor diagnóstico, protótipo com dados fictícios, projeto-piloto com um conjunto autorizado de equipamentos, integração gradual e manutenção. O escopo deve definir titularidade do código, licença, hospedagem, suporte, SLA, atualização documental, segurança, propriedade dos dados e integrações. Não assumir acesso a catálogos proprietários ou sistemas corporativos antes de autorização formal.
